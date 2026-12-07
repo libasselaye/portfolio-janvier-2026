@@ -28,8 +28,6 @@ const products: Record<
     root: string;
     layout: "mobile" | "desktop";
     tone: "light" | "dark";
-    taglineFr: string;
-    taglineEn: string;
     titleFr: string;
     titleEn: string;
     screens: readonly {
@@ -46,8 +44,6 @@ const products: Record<
     root: `${base}libfuel/`,
     layout: "mobile",
     tone: "light",
-    taglineFr: "Manger, suivre, comprendre.",
-    taglineEn: "Eat, track, understand.",
     titleFr: "Une journée, puis la tendance.",
     titleEn: "One day, then the trend.",
     screens: [
@@ -61,8 +57,6 @@ const products: Record<
     root: `${base}libleadin/`,
     layout: "desktop",
     tone: "dark",
-    taglineFr: "Chercher, qualifier, contacter.",
-    taglineEn: "Find, qualify, contact.",
     titleFr: "De la recherche au suivi.",
     titleEn: "From search to follow-up.",
     screens: [
@@ -76,8 +70,6 @@ const products: Record<
     root: `${base}librain/`,
     layout: "desktop",
     tone: "light",
-    taglineFr: "Un écran pour tout piloter.",
-    taglineEn: "One screen to run it all.",
     titleFr: "Les chiffres, puis les actions.",
     titleEn: "The figures, then the actions.",
     screens: [
@@ -91,8 +83,6 @@ const products: Record<
     root: `${base}knowledge/`,
     layout: "desktop",
     tone: "light",
-    taglineFr: "Enseigner, suivre, progresser.",
-    taglineEn: "Teach, follow, progress.",
     titleFr: "Trois espaces, un même suivi.",
     titleEn: "Three spaces, one shared record.",
     screens: [
@@ -106,8 +96,6 @@ const products: Record<
     root: `${base}libticket/`,
     layout: "desktop",
     tone: "light",
-    taglineFr: "Signaler, trier, résoudre.",
-    taglineEn: "Report, sort, resolve.",
     titleFr: "Du signalement à la résolution.",
     titleEn: "From report to resolution.",
     screens: [
@@ -121,8 +109,6 @@ const products: Record<
     root: `${base}openstudio/`,
     layout: "desktop",
     tone: "light",
-    taglineFr: "Écrire, générer, assembler.",
-    taglineEn: "Write, generate, assemble.",
     titleFr: "Du prompt au montage.",
     titleEn: "From prompt to final cut.",
     screens: [
@@ -136,8 +122,6 @@ const products: Record<
     root: `${base}aminteu/`,
     layout: "mobile",
     tone: "light",
-    taglineFr: "Donner, cocher, partager.",
-    taglineEn: "Give, tick, share.",
     titleFr: "Chaque prise, vue par tous.",
     titleEn: "Every dose, seen by everyone.",
     screens: [
@@ -153,7 +137,6 @@ export function ProductScreenshotCover({ product, en }: { product: Product; en: 
   return <div className={`product-visual screenshot-cover screenshot-cover-${product} is-${item.layout} is-${item.tone}`}>
     <div className="screenshot-cover-copy">
       <span className="eyebrow">{item.name} / {en ? "THE APPLICATION" : "L’APPLICATION"}</span>
-      <strong>{en ? item.taglineEn : item.taglineFr}</strong>
       <small>{en ? "Real screenshots · Demo data" : "Captures réelles · Données de démo"}</small>
     </div>
     <div className="screenshot-cover-media" aria-hidden="true">
