@@ -228,7 +228,7 @@ export const contentFr: Content = {
       {
         title: "LibOrga — Organisation des tâches",
         description:
-          "J’ai développé LibOrga pour organiser les tâches selon leur urgence et leur importance, avec la matrice d’Eisenhower. On peut noter une tâche, la déplacer d’un quadrant à l’autre et retrouver sa journée dans une vue dédiée. Un calendrier, un minuteur de concentration et un bilan hebdomadaire complètent l’application.\n\nLa saisie reconnaît une date ou une priorité dans une phrase. On peut aussi scanner une liste papier pour la convertir en tâches. L’application repose sur Next.js et Supabase, et s’installe sur mobile comme une PWA.",
+          "J’ai développé LibOrga pour organiser les tâches selon leur urgence et leur importance, avec la matrice d’Eisenhower. On peut noter une tâche, la déplacer d’un quadrant à l’autre et retrouver sa journée dans une vue dédiée. Un calendrier, un minuteur de concentration et un bilan hebdomadaire complètent l’application.\n\nLa saisie reconnaît une date ou une priorité dans une phrase, et la photo d’une liste papier, même manuscrite, est lue par un modèle de vision qui propose les tâches à relire. Des notifications push rappellent les créneaux du jour, les tâches à rendre et la revue du dimanche.\n\nL’application repose sur Next.js et Supabase et s’installe sur mobile comme une PWA. Je l’ai ensuite déplacée de Supabase Cloud et Vercel vers un Supabase auto-hébergé sur mon VPS, avec Docker, une copie des données que l’on peut répéter et un script qui vérifie chaque table.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -237,12 +237,12 @@ export const contentFr: Content = {
           "Supabase",
           "PostgreSQL",
           "RLS",
-          "tesseract.js",
+          "Web Push",
           "PWA",
-          "Vercel",
+          "Docker",
         ],
-        repo: "https://github.com/libasselaye/LibOrga",
-        demo: "https://liborga.vercel.app",
+        repo: "#",
+        demo: "https://liborga.libasse.tech",
       },
       {
         title: "Libfuel — Suivi alimentaire",
@@ -260,7 +260,7 @@ export const contentFr: Content = {
           "Vitest",
           "Edge Functions",
         ],
-        repo: "https://github.com/libasselaye/Libfuel",
+        repo: "#",
         demo: "https://libfuel.vercel.app",
       },
       {
@@ -306,25 +306,25 @@ export const contentFr: Content = {
         demo: "#",
       },
       {
-        title: "LiBrain — Assistant IA personnel",
+        title: "LiBrain — Cockpit personnel",
         description:
-          "LiBrain est un assistant avec lequel on peut gérer ses emails, son agenda, ses contacts et ses finances en écrivant une demande. J’ai connecté quatre agents spécialisés à Gmail, Google Calendar et Airtable, avec n8n pour répartir les tâches.\n\nL’interface est développée en React. LiteLLM centralise les appels aux modèles, suit leur coût et permet de basculer vers un autre fournisseur lorsqu’un service est indisponible. L’ensemble est déployé avec Docker et Traefik.",
+          "LiBrain rassemble dans une seule application mes finances, la facturation de mon activité d’indépendant, mes mails, mon agenda, mes tâches LibOrga et l’état de mon serveur. L’écran « Aujourd’hui » résume les chiffres clés et ce qui reste à traiter, et un brief arrive chaque matin en notification.\n\nOn peut discuter avec LiBrain : il lit ces données et cite ses sources dans chaque réponse. Les mails sont triés toutes les quinze minutes, avec un résumé et une réponse proposée, et les factures se créent en PDF puis partent en brouillon Gmail. L’IA ne produit que des propositions : rien n’est envoyé ni payé sans validation.\n\nCette deuxième version remplace la première, construite avec des agents n8n. Elle repose sur Next.js et PostgreSQL, passe par LiteLLM pour choisir le modèle d’IA et s’installe comme une PWA sur Mac, iPad et iPhone. Un serveur MCP permet aussi d’interroger les mêmes données depuis Claude.",
         tags: [
+          "Next.js 16",
           "React 19",
-          "Vite 7",
           "TypeScript",
-          "React Router",
           "Tailwind CSS v4",
-          "Supabase Auth",
-          "n8n",
+          "PostgreSQL",
+          "Better Auth",
           "LiteLLM",
-          "Docker Compose",
+          "Google OAuth",
+          "Web Push",
+          "MCP",
+          "Docker",
           "Traefik",
-          "Groq",
-          "DeepSeek",
         ],
-        repo: "https://github.com/libasselaye/librain",
-        demo: "http://72.62.186.157:8084/",
+        repo: "#",
+        demo: "#",
       },
       {
         title: "Portfolio — Site web et assistant IA",
@@ -462,7 +462,7 @@ export const contentFr: Content = {
       {
         title: "Knowledge — Cours particuliers",
         description:
-          "Knowledge réunit le suivi pédagogique et la mise en relation pour les cours particuliers. Le professeur planifie ses cours, partage des ressources, donne des devoirs et suit la progression de chaque élève par compétence. Élèves, parents et professeurs ont chacun leur espace et leurs identifiants ; un parent crée et administre le compte de son enfant mineur. Une marketplace publique permet de chercher un professeur, de consulter sa fiche et de lui envoyer une demande.\n\nL’API est en NestJS avec Prisma et PostgreSQL, le site en Next.js. Les fichiers déposés sont stockés sur Cloudflare R2. J’ai aussi développé un back-office avec un journal des actions, et des sessions que l’on peut consulter et révoquer une par une. L’ensemble tourne sur un VPS avec Docker et Traefik.",
+          "Knowledge réunit le suivi pédagogique et la mise en relation pour les cours particuliers. Le professeur planifie ses cours, partage des ressources, donne des devoirs et suit la progression de chaque élève par compétence. Élèves, parents et professeurs ont chacun leur espace et leurs identifiants ; un parent crée et administre le compte de son enfant mineur. Une marketplace publique permet de chercher un professeur, de consulter sa fiche et de lui envoyer une demande. Devoirs et ressources acceptent un fichier de l’ordinateur, un lien ou un document déjà présent dans l’application.\n\nL’API est en NestJS avec Prisma et PostgreSQL, le site en Next.js. Les fichiers déposés sont stockés sur Cloudflare R2. J’ai aussi développé un back-office avec un journal des actions, et des sessions que l’on peut consulter et révoquer une par une. L’ensemble tourne sur un VPS avec Docker et Traefik.",
         tags: [
           "NestJS",
           "Prisma",
@@ -481,7 +481,7 @@ export const contentFr: Content = {
       {
         title: "LibTicket — Suivi de tickets",
         description:
-          "J’ai développé LibTicket pour suivre les demandes des clients dont je gère les projets. Je crée un projet et j’envoie un lien d’invitation : le client l’ouvre, donne son nom, sans mot de passe, puis signale un bug ou une demande avec des captures d’écran. De mon côté, je trie, j’assigne et je fais avancer les tickets sur un tableau à cinq colonnes.\n\nL’application repose sur Next.js et PostgreSQL, avec seulement quatre dépendances à l’exécution. Les sessions sont limitées à 90 jours et seule l’empreinte des jetons est stockée. Chaque nuit, la base et les captures sont sauvegardées sur le serveur et sur Cloudflare R2.",
+          "J’ai développé LibTicket pour suivre les demandes des clients dont je gère les projets. Je crée un projet et j’envoie un lien d’invitation : le client l’ouvre, donne son nom, sans mot de passe, puis signale un bug ou une demande avec des captures d’écran. De mon côté, je trie, j’assigne et je fais avancer les tickets sur un tableau à cinq colonnes. Les clients invités disposent des mêmes actions que moi sur les tickets de leur projet, et l’historique garde la date et l’heure exactes de chaque changement.\n\nL’application repose sur Next.js et PostgreSQL, avec seulement quatre dépendances à l’exécution. Les sessions sont limitées à 90 jours et seule l’empreinte des jetons est stockée. Chaque nuit, la base et les captures sont sauvegardées sur le serveur et sur Cloudflare R2.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -497,7 +497,7 @@ export const contentFr: Content = {
       {
         title: "OpenStudio — Studio image et vidéo",
         description:
-          "OpenStudio est un studio de génération d’images et de vidéos que l’on héberge soi-même. Un même routeur donne accès aux modèles de Gemini, d’OpenAI, d’Anthropic et de Kling. On y compose un prompt à partir de préréglages, on compare les prises sur une planche-contact, on garde des personnages d’une image à l’autre et on assemble les plans d’un storyboard.\n\nLe coût de chaque génération est estimé avant le lancement et un plafond de budget bloque les dépenses imprévues. Par défaut, l’application tourne avec un fournisseur simulé, ce qui permet de la développer et de la tester sans rien dépenser. Elle repose sur Next.js, SQLite avec Drizzle, une file de tâches avec reprise et ffmpeg pour le montage.",
+          "OpenStudio est un studio de génération d’images et de vidéos que l’on héberge soi-même. Un même routeur donne accès aux modèles de Gemini, d’OpenAI, d’Anthropic et de Kling. On y compose un prompt à partir de préréglages, on compare les prises sur une planche-contact, on garde des personnages d’une image à l’autre et on assemble les plans d’un storyboard.\n\nJ’y ai ensuite ajouté un studio « Shorts » qui mène une vidéo courte en six étapes, du script au montage exporté, en passant par le découpage en plans, les images clés, les vidéos, la voix et la musique. Un studio audio produit voix et musiques, un mode avatar fait parler un personnage, et des outils permettent de recadrer, prolonger ou retoucher une image ou une vidéo.\n\nLe coût de chaque génération est estimé avant le lancement et un plafond de budget bloque les dépenses imprévues. Par défaut, l’application tourne avec un fournisseur simulé, ce qui permet de la développer et de la tester sans rien dépenser. Elle repose sur Next.js, SQLite avec Drizzle, une file de tâches avec reprise et ffmpeg pour le montage.",
         tags: [
           "Next.js 16",
           "TypeScript",
@@ -517,7 +517,7 @@ export const contentFr: Content = {
       {
         title: "LibMedoc (Aminteu) — Suivi des médicaments",
         description:
-          "LibMedoc, qui s’appelle Aminteu pour ses utilisateurs, permet à une famille de suivre ensemble les prises de médicaments et les séances d’oxygène d’un proche. Chacun se connecte avec son code personnel et coche une prise ; tous les écrans ouverts se mettent à jour en direct. Des rappels et des alertes arrivent par notification quand une prise est en retard.\n\nLes règles sont garanties par PostgreSQL : une prise ne s’enregistre qu’une fois, deux séances d’oxygène ne peuvent pas se chevaucher et rien n’est supprimé, seulement annulé avec un motif. Le serveur est en Node.js avec Fastify et l’interface est une PWA sans framework. Un workflow n8n recopie le journal dans un Google Sheet, et les mises en ligne se font sans coupure.",
+          "LibMedoc, qui s’appelle Aminteu pour ses utilisateurs, permet à une famille de suivre ensemble les prises de médicaments et les séances d’oxygène d’un proche. Chacun se connecte avec son code personnel et coche une prise ; tous les écrans ouverts se mettent à jour en direct. Des rappels et des alertes arrivent par notification quand une prise est en retard. Les rendez-vous et examens ont leur propre onglet, avec leurs rappels, et chacun peut laisser un mot sur une prise.\n\nLes règles sont garanties par PostgreSQL : une prise ne s’enregistre qu’une fois, deux séances d’oxygène ne peuvent pas se chevaucher et rien n’est supprimé, seulement annulé avec un motif. Le serveur est en Node.js avec Fastify et l’interface est une PWA sans framework. Un workflow n8n recopie le journal dans un Google Sheet, et les mises en ligne se font sans coupure.",
         tags: [
           "Node.js 22",
           "Fastify",
@@ -563,6 +563,30 @@ export const contentFr: Content = {
           "SerenityRituals est la page de présentation d’une pratique d’harmonisation énergétique. Elle présente la praticienne, ses accompagnements, le déroulement d’une séance, des témoignages et une FAQ, avec une prise de rendez-vous sur Calendly.\n\nLe site est statique et sans étape de build : React et Babel sont chargés depuis un CDN et les composants sont compilés dans le navigateur.",
         tags: ["React 18", "Babel Standalone", "HTML", "CSS", "Calendly"],
         repo: "https://github.com/libasselaye/serenityrituals",
+        demo: "#",
+      },
+      {
+        title: "Veille IA quotidienne avec n8n",
+        description:
+          "Chaque matin à 6 h 30, ce workflow n8n lit l’actualité de l’IA des dernières 24 heures : blogs officiels, notes de version, Reddit, chaînes YouTube et Hacker News. Il écarte les doublons et ce qui a déjà été envoyé, puis classe les sujets selon leur traction.\n\nUn modèle de langage en tire cinq idées de vidéos courtes, avec un résumé, un verdict « vrai ou hype », deux accroches et un plan de 45 à 60 secondes. Le rapport arrive vers 7 h par mail ou sur Telegram. Chaque source porte une référence que le modèle doit citer, ce qui l’empêche d’inventer un lien.",
+        tags: ["n8n", "Claude API", "LiteLLM", "RSS", "Reddit", "YouTube", "Hacker News", "Telegram", "Gmail"],
+        repo: "#",
+        demo: "#",
+      },
+      {
+        title: "Production de vidéos courtes avec HyperFrames",
+        description:
+          "Pour mes vidéos sur l’IA, j’ai analysé la structure d’un format de reels qui fonctionne : accroche, rythme, inserts visuels et sous-titres. J’en ai tiré une méthode écrite : formule du reel, modèle de script, style des inserts, règles de sous-titrage et liste de contrôle avant publication.\n\nJ’ai ensuite réalisé une vidéo de présentation d’environ une minute avec HyperFrames, qui transforme des pages HTML animées en vidéo. Le montage peut se poursuivre dans DaVinci Resolve, que je pilote depuis Claude grâce à un serveur MCP.",
+        tags: ["HyperFrames", "HTML", "DaVinci Resolve", "MCP", "Remotion", "Montage vidéo"],
+        repo: "#",
+        demo: "#",
+      },
+      {
+        title: "Site vitrine — Restaurant à emporter",
+        description:
+          "J’ai réalisé le site d’un petit restaurant de poulet rôti à emporter dans le Var. Tout le contenu, du menu aux horaires, vient d’un seul fichier de configuration : un script Node en génère les pages statiques, le plan du site, l’image de partage et les données structurées lues par Google.\n\nLe site est publié sur Netlify. J’ai aussi préparé un guide pour la fiche Google et la Search Console, et un générateur de calendrier qui propose trente jours de publications Instagram et TikTok, avec l’idée de tournage, l’accroche et la légende.",
+        tags: ["HTML", "CSS", "Node.js", "Schema.org", "SEO local", "Netlify"],
+        repo: "#",
         demo: "#",
       },
     ],
