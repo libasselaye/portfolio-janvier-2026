@@ -228,7 +228,7 @@ export const contentFr: Content = {
       {
         title: "LibOrga — Organisation des tâches",
         description:
-          "LibOrga m’aide à organiser mes tâches. Je les range selon leur urgence et leur importance, je vois ce que j’ai à faire dans la journée et je fais le point chaque dimanche.\n\nPour aller vite, je peux écrire une tâche comme une phrase, par exemple « appeler le garage demain », ou prendre en photo une liste papier : l’application la transforme en tâches. Elle s’installe sur le téléphone et m’envoie des rappels.",
+          "LibOrga, c’est mon application pour organiser mes tâches avec la matrice d’Eisenhower. Le principe : chaque tâche est rangée selon deux questions, est-elle urgente, est-elle importante ? Cela donne quatre cases, qui disent tout de suite quoi faire en premier et quoi remettre à plus tard. On déplace une tâche d’une case à l’autre d’un geste, et la vue « Aujourd’hui » montre la tâche du moment, la suite de la journée et le planning heure par heure.\n\nPour noter une tâche, j’écris simplement une phrase comme « appeler le garage demain » : l’application reconnaît la date et la priorité. Je peux aussi prendre en photo une liste papier, même écrite à la main, et elle me propose les tâches à valider. Un minuteur m’aide à rester concentré, des notifications me rappellent ce qui arrive, et chaque dimanche un bilan me montre ce que j’ai accompli dans la semaine.\n\nElle s’installe sur le téléphone comme une vraie application, et je l’ai déplacée sur mon propre serveur pour ne plus dépendre de services extérieurs.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -247,7 +247,7 @@ export const contentFr: Content = {
       {
         title: "Libfuel — Suivi alimentaire",
         description:
-          "Libfuel sert à suivre ce que je mange. Je note mes repas et l’application compte les calories, les protéines, les glucides et les lipides de la journée. Je peux chercher un aliment, scanner un code-barres ou simplement prendre mon assiette en photo.\n\nJe peux aussi enregistrer mes recettes, suivre mon poids et voir ma moyenne de la semaine. Mon objectif de calories s’ajuste tout seul quand mon poids change.",
+          "Libfuel est mon application de suivi alimentaire. Je note ce que je mange au fil de la journée, et elle me montre combien de calories il me reste, avec le détail des protéines, des glucides et des lipides.\n\nPour ajouter un aliment, j’ai le choix : le chercher dans les bases CIQUAL et Open Food Facts, scanner son code-barres, ou prendre mon assiette en photo pour qu’une IA estime ce qu’elle contient et en quelle quantité. Je peux aussi enregistrer mes recettes pour ne pas tout ressaisir.\n\nMon objectif de calories est calculé à partir de mon profil et se met à jour à chaque pesée. Les statistiques de la semaine et la courbe de poids m’aident à voir si mes habitudes vont dans le bon sens. L’application s’appelait d’abord LibCalPilot.",
         tags: [
           "React 19",
           "Vite",
@@ -266,7 +266,7 @@ export const contentFr: Content = {
       {
         title: "LibLeadIN — Prospection B2B",
         description:
-          "LibLeadIN m’aide à trouver des clients. Je cherche des entreprises, l’application retrouve les bonnes personnes à contacter et leur adresse mail, puis prépare un message personnalisé pour chacune.\n\nJe relis chaque message avant de l’envoyer, et un tableau de bord me montre où en est chaque contact.",
+          "LibLeadIN est un outil de prospection pour trouver de nouveaux clients. Je lui décris les entreprises que je cherche, il trouve les personnes à contacter et récupère leurs coordonnées.\n\nÀ partir de ce qu’il a appris sur chaque prospect, il rédige un message personnalisé que je peux relire et modifier avant l’envoi. Tout est enregistré dans un tableau, et un tableau de bord me montre où en est chaque contact et ce qui s’est passé récemment.\n\nEn coulisses, quatre automatisations n8n se partagent le travail : la recherche, la préparation des mails, l’envoi et le suivi des contacts.",
         tags: [
           "Next.js",
           "n8n",
@@ -285,7 +285,7 @@ export const contentFr: Content = {
       {
         title: "LibJobPilot — Recherche d’emploi",
         description:
-          "LibJobPilot m’a aidé à chercher un emploi en data et en IA. Il rassemble les offres de LinkedIn, Indeed et Glassdoor et me dit lesquelles correspondent le mieux à mon profil.\n\nJe suis mes candidatures et mes relances sur un tableau, et une partie des formulaires de candidature se remplit automatiquement.",
+          "J’ai créé LibJobPilot pendant ma recherche d’emploi en data et en IA, pour gagner du temps sur le tri des offres. Il récupère les annonces de LinkedIn, Indeed et Glassdoor, puis une IA les compare à mon profil et me dit lesquelles valent vraiment la peine.\n\nJe suis ensuite chaque candidature sur un tableau, de l’envoi jusqu’à la réponse, avec les relances à faire. Sur Indeed et Glassdoor, certaines étapes de candidature se remplissent même automatiquement.",
         tags: [
           "React 19",
           "Vite 6",
@@ -308,7 +308,7 @@ export const contentFr: Content = {
       {
         title: "LiBrain — Cockpit personnel",
         description:
-          "LiBrain, c’est mon tableau de bord personnel. Il regroupe au même endroit mes comptes, mes factures de freelance, mes mails, mon agenda et mes tâches. Chaque matin, il m’envoie un résumé de la journée.\n\nJe peux aussi lui poser des questions, comme « combien j’ai dépensé en courses ce mois-ci ? », et il me répond en montrant d’où vient l’information. Il trie mes mails, propose des réponses et prépare mes factures, mais rien ne part sans mon accord.",
+          "LiBrain, c’est mon cockpit personnel : une seule application qui regroupe mes finances, la facturation de mon activité de freelance, mes mails, mon agenda, mes tâches LibOrga et l’état de mon serveur. L’écran « Aujourd’hui » me montre en un coup d’œil ma trésorerie, ce qui reste à encaisser et ce qui m’attend, et un résumé arrive chaque matin sur mon téléphone.\n\nJe peux aussi lui parler. Si je demande « combien j’ai dépensé en courses ce mois-ci ? », il va chercher la réponse dans mes données et me montre d’où elle vient. Il trie mes mails tous les quarts d’heure, me propose des réponses et prépare mes factures en PDF, prêtes à partir depuis Gmail. Mais l’IA ne fait que proposer : rien n’est envoyé ni payé sans mon accord.\n\nC’est la deuxième version. La première reposait sur des automatisations n8n ; celle-ci est une vraie application, qui s’installe sur mon Mac, mon iPad et mon iPhone.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -329,7 +329,7 @@ export const contentFr: Content = {
       {
         title: "Portfolio — Site web et assistant IA",
         description:
-          "Le site que vous êtes en train de lire. Il présente mon parcours et mes projets, en français et en anglais.\n\nUn assistant IA répond aux questions des visiteurs, et le formulaire de contact m’envoie directement les messages par mail.",
+          "C’est le site que vous êtes en train de lire. Il présente mon parcours, mes expériences et mes projets, en français comme en anglais.\n\nUn assistant IA peut répondre aux questions des visiteurs sur mon profil, et le formulaire de contact m’envoie les messages directement par mail. Le site tourne sur mon propre serveur et se met à jour dès que je publie une modification.",
         tags: ["React", "Vite", "Tailwind", "n8n", "Docker", "Nginx", "CI/CD"],
         repo: "#",
         demo: "#",
@@ -337,7 +337,7 @@ export const contentFr: Content = {
       {
         title: "Extraction de données avec n8n et DeepSeek",
         description:
-          "Ces automatisations lisent des PDF et des mails, en sortent les informations utiles et les rangent dans un tableau Google Sheets. Si un document pose problème, je reçois une alerte.",
+          "Beaucoup d’informations arrivent dans des PDF ou des mails, et les recopier à la main prend du temps. Ces automatisations lisent ces documents, en extraient les informations demandées, puis les rangent proprement dans un tableau Google Sheets.\n\nC’est l’IA DeepSeek qui lit le contenu, et n8n qui enchaîne les étapes. Si un document ne passe pas, je reçois une alerte pour aller voir ce qui s’est passé.",
         tags: ["n8n", "DeepSeek", "Agentic AI", "PDF", "Google Sheets"],
         repo: "#",
         demo: "#",
@@ -345,7 +345,7 @@ export const contentFr: Content = {
       {
         title: "Import de données de santé vers MariaDB",
         description:
-          "Un script qui importe des fichiers de données de santé dans une base de données. Avant l’import, il nettoie les valeurs, retire les doublons et met de côté les lignes incohérentes.",
+          "Un script Python qui importe des données de santé, livrées sous forme de fichiers CSV, dans une base MariaDB. Les fichiers ne correspondent pas toujours au format de la base : le script les adapte, nettoie les valeurs, gère les doublons et repère les incohérences avant l’import. Il tourne sur un serveur Linux.",
         tags: ["Python", "MariaDB", "CSV", "ETL", "Linux"],
         repo: "#",
         demo: "#",
@@ -353,7 +353,7 @@ export const contentFr: Content = {
       {
         title: "Génération de vidéos publicitaires",
         description:
-          "Une automatisation qui crée des vidéos publicitaires avec l’IA. Elle génère la vidéo et son titre, la range dans Google Drive et note le résultat dans un tableau, sans que j’aie à surveiller chaque étape.",
+          "Une automatisation qui produit des vidéos publicitaires avec l’IA. Elle génère la vidéo avec fal.ai et prépare son titre avec OpenAI.\n\nUne génération peut prendre du temps : le workflow attend qu’elle soit terminée, dépose la vidéo dans Google Drive et note le résultat dans un tableau. Plus besoin de surveiller chaque demande à la main.",
         tags: [
           "fal.ai",
           "ChatGPT",
@@ -368,7 +368,7 @@ export const contentFr: Content = {
       {
         title: "Création de visuels pour des produits e-commerce",
         description:
-          "À partir de la fiche d’un produit dans un tableau, cette automatisation crée une image du produit avec l’IA, l’enregistre dans Google Drive et ajoute son lien au tableau.",
+          "Cette automatisation crée des visuels pour les produits d’une boutique en ligne. Elle part des informations d’un produit dans un tableau Google Sheets et demande à Gemini Imagen de générer une image.\n\nUne fois l’image prête, elle l’enregistre dans Google Drive et ajoute son lien à la ligne du produit. On peut ainsi préparer les visuels de tout un catalogue sans les faire un par un.",
         tags: [
           "Google AI Studio",
           "Gemini Imagen",
@@ -383,7 +383,7 @@ export const contentFr: Content = {
       {
         title: "Génération et retouche d’images avec n8n",
         description:
-          "Un petit formulaire où l’on envoie une ou plusieurs images avec une consigne, par exemple « change le fond », et l’IA renvoie les images retouchées.",
+          "Un petit formulaire pour retoucher des images avec l’IA. On envoie une ou plusieurs images avec une consigne, par exemple « remplace le fond par une plage », et un modèle de Google AI Studio renvoie les images modifiées. L’automatisation n8n s’occupe de préparer les fichiers et d’appeler le modèle.",
         tags: [
           "n8n",
           "Google AI Studio",
@@ -398,7 +398,7 @@ export const contentFr: Content = {
       {
         title: "Aide-moi — Application d’assistance",
         description:
-          "Aide-moi est une application toute simple : on décrit son problème et une IA propose une solution. C’est le projet qui m’a appris à faire communiquer une interface web avec un serveur.",
+          "Aide-moi est une application simple : on décrit un problème dans un formulaire et une IA, DeepSeek, propose une réponse.\n\nC’est surtout le projet qui m’a appris à faire dialoguer une interface web avec un serveur : comment la demande part du navigateur, comment le serveur répond, et comment rendre accessible un service qui tourne sur mon ordinateur.",
         tags: ["React", "TypeScript", "n8n", "Cloudflare Tunnel", "DeepSeek"],
         repo: "#",
         demo: "#",
@@ -406,7 +406,7 @@ export const contentFr: Content = {
       {
         title: "Assistant IA sur Telegram",
         description:
-          "Un assistant sur Telegram, à qui l’on écrit comme à une personne. Il comprend la demande, va chercher l’information dans le logiciel de gestion de l’entreprise ou lance l’action demandée, puis répond dans la conversation.",
+          "Un assistant sur Telegram, à qui l’on écrit comme à un collègue. On lui demande une information ou une action ; l’IA comprend la demande, va chercher les données dans le logiciel de gestion de l’entreprise ou déclenche l’action dans les outils Google, puis répond directement dans la conversation.",
         tags: ["Telegram", "n8n", "Grok API", "Webhooks", "Automatisation"],
         repo: "#",
         demo: "#",
@@ -414,7 +414,7 @@ export const contentFr: Content = {
       {
         title: "Arbres de décision et forêts aléatoires",
         description:
-          "Un projet d’apprentissage automatique : j’ai programmé des arbres de décision et des forêts aléatoires, puis comparé leurs résultats.",
+          "Un projet d’apprentissage automatique où j’ai programmé moi-même des arbres de décision et des forêts aléatoires en Python. J’ai ensuite comparé leurs résultats pour comprendre dans quels cas l’un fait mieux que l’autre.",
         tags: ["Python", "ML", "Decision Trees", "Random Forests"],
         repo: "#",
         demo: "#",
@@ -422,7 +422,7 @@ export const contentFr: Content = {
       {
         title: "Communautés de chercheurs dans DBLP",
         description:
-          "À partir de DBLP, une base de publications scientifiques, j’ai repéré des groupes de chercheurs liés entre eux et je les ai représentés sous forme de graphes.",
+          "DBLP recense des millions de publications en informatique. À partir des liens entre chercheurs, j’ai construit un graphe et cherché les communautés, c’est-à-dire les groupes très liés entre eux. Des visualisations en Python permettent d’explorer ces groupes et ce qui les relie.",
         tags: ["Graphes", "Visualisation", "Python"],
         repo: "#",
         demo: "#",
@@ -430,7 +430,7 @@ export const contentFr: Content = {
       {
         title: "Analyse et regroupement de données automobiles",
         description:
-          "J’ai étudié un jeu de données sur des voitures pour regrouper les modèles qui se ressemblent.",
+          "À partir d’un jeu de données sur des voitures, j’ai utilisé l’analyse en composantes principales pour résumer leurs nombreuses caractéristiques, puis le clustering pour regrouper les modèles qui se ressemblent.",
         tags: ["ACP", "Clustering", "Analyse multivariée"],
         repo: "#",
         demo: "#",
@@ -438,7 +438,7 @@ export const contentFr: Content = {
       {
         title: "Analyse du World Happiness Report avec SAS",
         description:
-          "J’ai analysé les données du World Happiness Report avec SAS et présenté les résultats dans un rapport.",
+          "Le World Happiness Report classe chaque année les pays selon le bien-être de leurs habitants. J’ai exploré ces données avec SAS et présenté les résultats dans un rapport qui les replace dans leur contexte.",
         tags: ["SAS", "Statistiques", "BI"],
         repo: "#",
         demo: "#",
@@ -446,7 +446,7 @@ export const contentFr: Content = {
       {
         title: "Analyse exploratoire avec Python",
         description:
-          "J’explore plusieurs jeux de données avec Python pour voir comment les variables se répartissent et comment elles sont liées, puis je résume ce que j’ai trouvé.",
+          "Une exploration de plusieurs jeux de données avec Python et Pandas. Je regarde comment chaque variable se répartit et comment elles sont liées entre elles, puis je résume ce que j’en ai appris.",
         tags: ["EDA", "Python", "Pandas"],
         repo: "#",
         demo: "#",
@@ -454,7 +454,7 @@ export const contentFr: Content = {
       {
         title: "Projet de licence — Application de quiz",
         description:
-          "Pour mon projet de fin de licence, j’ai créé une application de quiz : on répond aux questions, le score se calcule et les résultats s’affichent à la fin.",
+          "Mon projet de fin de licence : une application de quiz. Elle pioche les questions dans une base, calcule le score au fil des réponses et affiche les résultats à la fin. C’était l’occasion de construire à la fois l’interface et la gestion des données.",
         tags: ["Fullstack", "UX", "Data"],
         repo: "#",
         demo: "#",
@@ -462,7 +462,7 @@ export const contentFr: Content = {
       {
         title: "Knowledge — Cours particuliers",
         description:
-          "Knowledge accompagne les cours particuliers. Le professeur planifie ses cours, donne des devoirs, partage des documents et suit les progrès de chaque élève. Élèves et parents ont chacun leur espace, et un parent gère le compte de son enfant.\n\nL’application sert aussi à trouver un professeur : les familles comparent les profils par matière, tarif et avis, puis envoient une demande.",
+          "Knowledge est une plateforme pour les cours particuliers. Le professeur y planifie ses cours, partage des ressources, donne des devoirs et suit la progression de chaque élève, compétence par compétence. Élèves, parents et professeurs ont chacun leur espace, et c’est le parent qui crée et gère le compte de son enfant mineur.\n\nElle sert aussi à trouver un professeur : une page publique permet de chercher par matière, de comparer les profils, les tarifs et les avis, puis d’envoyer une demande. Pour les devoirs et les ressources, on peut joindre un fichier, un lien ou un document déjà présent dans l’application.",
         tags: [
           "NestJS",
           "Prisma",
@@ -481,7 +481,7 @@ export const contentFr: Content = {
       {
         title: "LibTicket — Suivi de tickets",
         description:
-          "LibTicket me sert à suivre les demandes des clients dont je gère les projets. J’envoie un lien à un client : il l’ouvre, donne son nom et peut signaler un bug ou faire une demande, captures d’écran à l’appui, sans créer de mot de passe.\n\nDe mon côté, je trie les demandes et les fais avancer sur un tableau, de « Nouveau » à « Terminé ». Le client voit où en est chaque ticket, et chaque changement reste dans l’historique.",
+          "J’ai créé LibTicket pour suivre les demandes des clients dont je gère les projets, sans échanges de mails qui s’éparpillent. Pour chaque projet, j’envoie un lien d’invitation : le client l’ouvre, donne son nom, et c’est tout, pas de mot de passe à créer. Il peut alors signaler un bug ou faire une demande, avec des captures d’écran.\n\nDe mon côté, je trie les tickets, je les attribue et je les fais avancer sur un tableau à cinq colonnes, de « Nouveau » à « Terminé ». Le client suit l’avancement et peut agir sur les tickets de son projet, et l’historique garde la date et l’heure de chaque changement. Les données sont sauvegardées chaque nuit.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -497,7 +497,7 @@ export const contentFr: Content = {
       {
         title: "OpenStudio — Studio image et vidéo",
         description:
-          "OpenStudio est mon studio pour créer des images et des vidéos avec l’IA. J’y écris une idée, je génère plusieurs versions, je les compare, je garde les mêmes personnages d’une image à l’autre et j’assemble les plans d’une vidéo.\n\nUn espace dédié aux vidéos courtes m’accompagne du script jusqu’au montage final, avec la voix et la musique. Avant chaque génération, l’application affiche ce qu’elle va coûter, et un budget maximum évite les mauvaises surprises.",
+          "L’idée de départ : avoir mon propre Higgsfield. Ce genre de plateforme réunit les meilleurs modèles d’IA pour créer des images et des vidéos ; je voulais un studio à moi, installé sur ma machine, branché directement sur Gemini, OpenAI, Claude et Kling avec mes propres clés, et où je garde la main sur ce que je dépense. J’ai commencé OpenStudio en octobre, puis je l’ai rapproché peu à peu de ce que propose Higgsfield, avec mon propre design.\n\nAujourd’hui, on y écrit un prompt à partir de préréglages, on compare plusieurs prises côte à côte, on garde le même personnage d’une image à l’autre et on assemble des plans dans un storyboard. Un studio « Shorts » mène une vidéo courte en six étapes, du script au montage final, avec la voix et la musique ; un studio audio crée des voix et des musiques, et un mode avatar fait parler un personnage.\n\nComme chaque génération coûte de l’argent, l’application affiche le prix avant de lancer et bloque tout dépassement de budget. Par défaut, elle tourne avec un fournisseur simulé, ce qui permet de la tester sans rien dépenser.",
         tags: [
           "Next.js 16",
           "TypeScript",
@@ -517,7 +517,7 @@ export const contentFr: Content = {
       {
         title: "LibMedoc (Aminteu) — Suivi des médicaments",
         description:
-          "LibMedoc, qui s’appelle Aminteu pour la famille qui l’utilise, aide plusieurs personnes à s’occuper ensemble des médicaments d’un proche. Quand quelqu’un donne un médicament, il le coche, et tout le monde le voit aussitôt sur son téléphone. Si une prise est oubliée, une notification le rappelle.\n\nL’application suit aussi les séances d’oxygène, les rendez-vous médicaux et les examens. Chacun peut laisser un mot, et tout ce qui a été fait reste visible dans un journal.",
+          "LibMedoc, qui s’appelle Aminteu pour la famille qui l’utilise, répond à un besoin concret : plusieurs personnes s’occupent des médicaments et de l’oxygène d’un proche, et il faut savoir qui a donné quoi, et quand. Chacun se connecte avec son code personnel ; quand quelqu’un coche une prise, tous les téléphones se mettent à jour aussitôt. Si une prise est en retard, une notification prévient la famille.\n\nLes rendez-vous et les examens ont leur propre onglet, avec des rappels, et chacun peut laisser un mot sur une prise. Rien ne s’efface : une erreur s’annule avec un motif, et tout reste dans le journal, signé et horodaté. Une même prise ne peut pas être enregistrée deux fois, et deux séances d’oxygène ne peuvent pas se chevaucher.",
         tags: [
           "Node.js 22",
           "Fastify",
@@ -536,7 +536,7 @@ export const contentFr: Content = {
       {
         title: "Praxio — Registre de professionnels de santé",
         description:
-          "Praxio a été réalisé pour un organisme de formation qui s’adresse aux professionnels de santé. L’application rassemble les praticiens de toute la France à partir de plusieurs annuaires publics, et indique d’où vient chaque information et quand elle a été vérifiée.\n\nChaque commercial y retrouve les praticiens de son secteur, peut les exporter et suit son activité.",
+          "Praxio a été réalisé pour un organisme de formation qui s’adresse aux professionnels de santé. Son but : constituer un registre national des praticiens en croisant plusieurs sources publiques, comme le RPPS et l’annuaire MSSanté. Pour chaque information, on sait d’où elle vient, quand elle a été vérifiée et à quel point elle est fiable.\n\nLa difficulté, c’est qu’un même praticien apparaît souvent dans plusieurs sources : l’application rapproche ces fiches, et un tableau de bord permet de contrôler ces rapprochements. Chaque commercial a son portefeuille, défini par profession et par territoire, avec des exports et un écran de suivi.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -552,7 +552,7 @@ export const contentFr: Content = {
       {
         title: "Site vitrine — Matériel médical",
         description:
-          "J’ai conçu la maquette du nouveau site d’un magasin qui loue et vend du matériel médical. Le client voulait un site simple et direct : un menu court et, pour chaque produit, à quoi il sert.\n\nOn y trouve treize catégories de produits et des articles de conseils, et l’accueil montre une maison en 3D.",
+          "J’ai conçu la maquette du nouveau site d’un magasin qui loue et vend du matériel médical. Le client voulait aller droit au but : un menu court, des textes sans répétition et, pour chaque produit, à quoi il sert concrètement.\n\nLe site compte 25 pages, dont treize catégories de produits et des articles de conseils. Sur la page d’accueil, une maison en coupe s’affiche en 3D.",
         tags: ["HTML", "CSS", "JavaScript", "three.js", "Python", "Netlify"],
         repo: "#",
         demo: "#",
@@ -560,7 +560,7 @@ export const contentFr: Content = {
       {
         title: "SerenityRituals — Page de présentation",
         description:
-          "La page de présentation d’une praticienne en harmonisation énergétique. Elle présente son approche, le déroulement d’une séance et des témoignages, répond aux questions fréquentes et permet de prendre rendez-vous en ligne.",
+          "La page de présentation d’une praticienne en harmonisation énergétique. On y découvre la praticienne, ses accompagnements, le déroulement d’une séance, des témoignages et les réponses aux questions fréquentes.\n\nLes visiteurs peuvent réserver une séance directement depuis la page, grâce à Calendly. Le site est volontairement léger : une seule page, sans outil de construction.",
         tags: ["React 18", "Babel Standalone", "HTML", "CSS", "Calendly"],
         repo: "https://github.com/libasselaye/serenityrituals",
         demo: "#",
@@ -568,7 +568,7 @@ export const contentFr: Content = {
       {
         title: "Veille IA quotidienne avec n8n",
         description:
-          "Chaque matin, cette automatisation lit l’actualité de l’IA des dernières 24 heures sur des blogs, Reddit, YouTube et Hacker News, et garde les sujets dont on parle le plus.\n\nVers 7 h, je reçois par mail ou sur Telegram cinq idées de vidéos courtes, chacune avec un résumé, deux accroches et un plan. Chaque idée cite ses sources, pour que je puisse vérifier.",
+          "Je fais des vidéos courtes sur l’IA, et suivre l’actualité chaque jour prend du temps. Cette automatisation s’en charge : chaque matin à 6 h 30, elle lit ce qui s’est passé dans les dernières 24 heures sur les blogs officiels, les notes de version, Reddit, YouTube et Hacker News. Elle écarte les doublons et ce que j’ai déjà reçu, puis classe les sujets selon l’intérêt qu’ils suscitent.\n\nVers 7 h, je reçois par mail ou sur Telegram cinq idées de vidéos, chacune avec un résumé, un verdict « vrai ou hype », deux accroches et un plan de 45 à 60 secondes. Chaque idée cite ses sources, ce qui empêche l’IA d’inventer un lien.",
         tags: ["n8n", "Claude API", "LiteLLM", "RSS", "Reddit", "YouTube", "Hacker News", "Telegram", "Gmail"],
         repo: "#",
         demo: "#",
@@ -576,7 +576,7 @@ export const contentFr: Content = {
       {
         title: "Production de vidéos courtes avec HyperFrames",
         description:
-          "Pour mes vidéos sur l’IA, j’ai étudié des reels qui marchent bien (l’accroche, le rythme, les sous-titres) et j’en ai tiré une méthode pour écrire et monter les miens.\n\nJ’ai ensuite réalisé une vidéo de présentation d’une minute à partir de pages web animées, que je peux retoucher dans DaVinci Resolve.",
+          "Pour mes vidéos sur l’IA, j’ai décortiqué un format de reels qui marche : l’accroche des premières secondes, le rythme, les images qui apparaissent pendant que je parle et les sous-titres. J’en ai tiré ma propre méthode, avec un modèle de script, des règles de sous-titrage et une liste de vérifications avant de publier.\n\nJ’ai ensuite réalisé une vidéo de présentation d’une minute avec HyperFrames, un outil qui transforme des pages web animées en vidéo. Je peux la peaufiner dans DaVinci Resolve, que je pilote directement depuis Claude.",
         tags: ["HyperFrames", "HTML", "DaVinci Resolve", "MCP", "Remotion", "Montage vidéo"],
         repo: "#",
         demo: "#",
@@ -584,7 +584,7 @@ export const contentFr: Content = {
       {
         title: "Site vitrine — Restaurant à emporter",
         description:
-          "Le site d’un petit restaurant de poulet rôti à emporter dans le Var : le menu, les horaires, l’adresse, et tout ce qu’il faut pour bien apparaître sur Google.\n\nJ’ai aussi préparé pour le restaurant un mois d’idées de publications Instagram et TikTok, avec ce qu’il faut filmer et le texte à écrire.",
+          "Le site d’un petit restaurant de poulet rôti à emporter dans le Var. Tout le contenu, du menu aux horaires, tient dans un seul fichier : il suffit de le modifier pour que les pages se régénèrent, et les informations sont présentées pour que Google les comprenne bien.\n\nJ’ai aussi accompagné le restaurant au-delà du site : un guide pour sa fiche Google, et un calendrier de trente jours de publications Instagram et TikTok, avec pour chaque jour l’idée à filmer, l’accroche et la légende.",
         tags: ["HTML", "CSS", "Node.js", "Schema.org", "SEO local", "Netlify"],
         repo: "#",
         demo: "#",
