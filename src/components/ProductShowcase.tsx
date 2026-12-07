@@ -1,4 +1,5 @@
 import { useState } from "react";
+import type { ReactNode } from "react";
 import "./ProductShowcase.css";
 
 export type Product =
@@ -11,6 +12,15 @@ export type Product =
   | "aminteu";
 
 const base = `${import.meta.env.BASE_URL}projects/`;
+
+function PhoneFrame({ className, children }: { className?: string; children: ReactNode }) {
+  return <div className={`phone-frame${className ? ` ${className}` : ""}`}>
+    <div className="phone-screen">
+      <div className="phone-status" aria-hidden="true"><span>9:41</span><i className="phone-island" /><span className="phone-indicators" /></div>
+      {children}
+    </div>
+  </div>;
+}
 const products: Record<
   Product,
   {
@@ -77,7 +87,6 @@ const products: Record<
     screens: [
       { file: "today", fr: "Aujourd’hui", en: "Today", textFr: "Trésorerie, sommes à encaisser et opérations à classer, avec l’agenda et l’activité de la nuit.", textEn: "Cash, amounts to collect and transactions to sort, alongside the calendar and overnight activity." },
       { file: "finances", fr: "Les finances", en: "Finances", textFr: "Entrées, sorties et dépenses par catégorie, mois par mois, à partir des relevés importés.", textEn: "Income, spending and expenses by category, month by month, from imported statements." },
-      { file: "invoices", fr: "Les factures", en: "Invoices", textFr: "Chaque mois, le temps validé, la facture et le virement sont rapprochés automatiquement.", textEn: "Each month, approved time, the invoice and the payment are matched automatically." },
     ],
   },
   knowledge: {
@@ -155,7 +164,9 @@ export function ProductScreenshotCover({ product, en }: { product: Product; en: 
       <small>{en ? "Real screenshots · Demo data" : "Captures réelles · Données de démo"}</small>
     </div>
     <div className="screenshot-cover-media" aria-hidden="true">
-      {item.cover.map((file, index) => <img key={file} className={`cover-shot cover-shot-${index + 1}`} src={`${item.root}${file}.png`} alt="" loading="lazy" />)}
+      {item.cover.map((file, index) => item.layout === "mobile"
+        ? <PhoneFrame key={file} className={`cover-shot cover-shot-${index + 1}`}><img src={`${item.root}${file}.png`} alt="" loading="lazy" /></PhoneFrame>
+        : <img key={file} className={`cover-shot cover-shot-${index + 1}`} src={`${item.root}${file}.png`} alt="" loading="lazy" />)}
     </div>
   </div>;
 }
@@ -176,7 +187,9 @@ export default function ProductShowcase({ product, en }: { product: Product; en:
     </div>
     <figure className={`is-${item.layout}`}>
       <a href={`${item.root}${screen.file}.png`} target="_blank" rel="noopener noreferrer" aria-label={en ? `Enlarge: ${screen.en} (new tab)` : `Agrandir : ${screen.fr} (nouvel onglet)`}>
-        <img src={`${item.root}${screen.file}.png`} alt={en ? `${item.name} — ${screen.en}, demo data` : `${item.name} — ${screen.fr}, données de démonstration`} />
+        {item.layout === "mobile"
+          ? <PhoneFrame><img src={`${item.root}${screen.file}.png`} alt={en ? `${item.name} — ${screen.en}, demo data` : `${item.name} — ${screen.fr}, données de démonstration`} /></PhoneFrame>
+          : <img src={`${item.root}${screen.file}.png`} alt={en ? `${item.name} — ${screen.en}, demo data` : `${item.name} — ${screen.fr}, données de démonstration`} />}
       </a>
       <figcaption aria-live="polite"><span>{en ? screen.textEn : screen.textFr}</span><a href={`${item.root}${screen.file}.png`} target="_blank" rel="noopener noreferrer">{en ? "View full size ↗" : "Voir en grand ↗"}</a></figcaption>
     </figure>
