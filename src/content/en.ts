@@ -496,9 +496,9 @@ export const contentEn: Content = {
         demo: "https://libticket.libasse.tech",
       },
       {
-        title: "OpenStudio — Image and video studio",
+        title: "LibStudio — Image and video studio",
         description:
-          "The starting idea: to have my own Higgsfield. That kind of platform brings the best AI models for creating images and videos together; I wanted a studio of my own, running on my machine, connected directly to Gemini, OpenAI, Claude and Kling with my own keys, where I stay in control of what I spend. I started OpenStudio in October, then gradually brought it closer to what Higgsfield offers, with my own design.\n\nToday, you can write a prompt from presets, compare several takes side by side, keep the same character from one image to the next and put shots together in a storyboard. A “Shorts” studio takes a short video through six steps, from script to final edit, with voice and music; an audio studio creates voices and music, and an avatar mode makes a character speak.\n\nSince every generation costs money, the app shows the price before starting and blocks anything over budget. By default, it runs with a simulated provider, so it can be tested without spending anything.",
+          "The starting idea: to have my own Higgsfield. That kind of platform brings the best AI models for creating images and videos together; I wanted a studio of my own, running on my machine, connected directly to Gemini, OpenAI, Claude and Kling with my own keys, where I stay in control of what I spend. I started LibStudio in October, then gradually brought it closer to what Higgsfield offers, with my own design.\n\nToday, you can write a prompt from presets, compare several takes side by side, keep the same character from one image to the next and put shots together in a storyboard. A “Shorts” studio takes a short video through six steps, from script to final edit, with voice and music; an audio studio creates voices and music, and an avatar mode makes a character speak.\n\nSince every generation costs money, the app shows the price before starting and blocks anything over budget. By default, it runs with a simulated provider, so it can be tested without spending anything.",
         tags: [
           "Next.js 16",
           "TypeScript",

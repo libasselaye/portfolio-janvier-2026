@@ -26,7 +26,6 @@ const products: Record<
   {
     name: string;
     root: string;
-    cover: readonly [string, string];
     layout: "mobile" | "desktop";
     tone: "light" | "dark";
     taglineFr: string;
@@ -45,7 +44,6 @@ const products: Record<
   libfuel: {
     name: "Libfuel",
     root: `${base}libfuel/`,
-    cover: ["today", "stats"],
     layout: "mobile",
     tone: "light",
     taglineFr: "Manger, suivre, comprendre.",
@@ -61,7 +59,6 @@ const products: Record<
   leadin: {
     name: "LibLeadIN",
     root: `${base}libleadin/`,
-    cover: ["dashboard", "prospects"],
     layout: "desktop",
     tone: "dark",
     taglineFr: "Chercher, qualifier, contacter.",
@@ -77,7 +74,6 @@ const products: Record<
   librain: {
     name: "LiBrain",
     root: `${base}librain/`,
-    cover: ["today", "finances"],
     layout: "desktop",
     tone: "light",
     taglineFr: "Un écran pour tout piloter.",
@@ -87,12 +83,12 @@ const products: Record<
     screens: [
       { file: "today", fr: "Aujourd’hui", en: "Today", textFr: "Trésorerie, sommes à encaisser et opérations à classer, avec l’agenda et l’activité de la nuit.", textEn: "Cash, amounts to collect and transactions to sort, alongside the calendar and overnight activity." },
       { file: "finances", fr: "Les finances", en: "Finances", textFr: "Entrées, sorties et dépenses par catégorie, mois par mois, à partir des relevés importés.", textEn: "Income, spending and expenses by category, month by month, from imported statements." },
+      { file: "mails", fr: "Les mails", en: "Email", textFr: "Chaque mail trié arrive avec un résumé et une réponse proposée, à valider avant l’envoi.", textEn: "Each sorted email comes with a summary and a suggested reply, to approve before sending." },
     ],
   },
   knowledge: {
     name: "Knowledge",
     root: `${base}knowledge/`,
-    cover: ["teacher", "marketplace"],
     layout: "desktop",
     tone: "light",
     taglineFr: "Enseigner, suivre, progresser.",
@@ -108,7 +104,6 @@ const products: Record<
   libticket: {
     name: "LibTicket",
     root: `${base}libticket/`,
-    cover: ["board", "ticket"],
     layout: "desktop",
     tone: "light",
     taglineFr: "Signaler, trier, résoudre.",
@@ -122,9 +117,8 @@ const products: Record<
     ],
   },
   openstudio: {
-    name: "OpenStudio",
+    name: "LibStudio",
     root: `${base}openstudio/`,
-    cover: ["home", "shorts"],
     layout: "desktop",
     tone: "light",
     taglineFr: "Écrire, générer, assembler.",
@@ -140,7 +134,6 @@ const products: Record<
   aminteu: {
     name: "LibMedoc (Aminteu)",
     root: `${base}aminteu/`,
-    cover: ["today", "appointments"],
     layout: "mobile",
     tone: "light",
     taglineFr: "Donner, cocher, partager.",
@@ -164,9 +157,9 @@ export function ProductScreenshotCover({ product, en }: { product: Product; en: 
       <small>{en ? "Real screenshots · Demo data" : "Captures réelles · Données de démo"}</small>
     </div>
     <div className="screenshot-cover-media" aria-hidden="true">
-      {item.cover.map((file, index) => item.layout === "mobile"
-        ? <PhoneFrame key={file} className={`cover-shot cover-shot-${index + 1}`}><img src={`${item.root}${file}.png`} alt="" loading="lazy" /></PhoneFrame>
-        : <img key={file} className={`cover-shot cover-shot-${index + 1}`} src={`${item.root}${file}.png`} alt="" loading="lazy" />)}
+      {item.screens.map((screen, index) => item.layout === "mobile"
+        ? <PhoneFrame key={screen.file} className={`cover-shot cover-shot-${index + 1}`}><img src={`${item.root}${screen.file}.png`} alt="" loading="lazy" /></PhoneFrame>
+        : <img key={screen.file} className={`cover-shot cover-shot-${index + 1}`} src={`${item.root}${screen.file}.png`} alt="" loading="lazy" />)}
     </div>
   </div>;
 }
