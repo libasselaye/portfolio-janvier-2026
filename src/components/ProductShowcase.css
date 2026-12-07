@@ -48,8 +48,8 @@
 .screenshot-cover-openstudio,.screenshot-gallery-openstudio{--product-text:#3d2500;background:#e0d6c4;color:var(--product-text)}
 .screenshot-gallery-openstudio{--figure-bg:#d3c7b2}
 .screenshot-cover-leadin{background:#0b0d17;color:#f4f5fa}
-.screenshot-cover-librain{background:#0c111d;color:#f4f5fa}
+.screenshot-cover-librain{--product-text:#25205a;background:#e6e4f7;color:var(--product-text)}
 .screenshot-gallery-leadin{background:#10131e;color:#f5f6fb}
-.screenshot-gallery-librain{background:#101522;color:#f5f6fb}
+.screenshot-gallery-librain{--product-text:#25205a;--figure-bg:#d8d5f0;background:#e6e4f7;color:var(--product-text)}
 
 @media(max-width:600px){.screenshot-cover{padding:23px 19px}.screenshot-cover-copy strong{font-size:26px;margin-top:26px}.screenshot-gallery{padding:30px 20px 24px}.screenshot-gallery-heading h3{font-size:27px}.screenshot-gallery-tabs{gap:5px}.screenshot-gallery-tabs button{font-size:10px;padding:9px 8px}.screenshot-gallery.is-mobile figure>a{padding:12px}.screenshot-gallery figure.is-mobile img{height:auto;max-height:540px}.screenshot-gallery figcaption{flex-direction:column;gap:9px}}
