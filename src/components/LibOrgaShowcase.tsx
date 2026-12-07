@@ -3,7 +3,7 @@ import "./LibOrgaShowcase.css";
 
 const root = `${import.meta.env.BASE_URL}projects/liborga/`;
 const screens = [
-  { file: "today-libasse", fr: "La journée", en: "Today", textFr: "Trois priorités, leurs créneaux et un accès au mode focus pour passer à l’action.", textEn: "Three priorities, their time slots and a focus mode to get started." },
+  { file: "today", fr: "La journée", en: "Today", textFr: "La tâche du moment, la suite de la journée et le planning heure par heure.", textEn: "The task at hand, the rest of the day and an hour-by-hour plan." },
   { file: "matrix", fr: "Les priorités", en: "Priorities", textFr: "La matrice d’Eisenhower aide à distinguer ce qui est urgent de ce qui est important.", textEn: "The Eisenhower matrix helps distinguish urgent work from important work." },
   { file: "bilan", fr: "Le bilan", en: "Review", textFr: "Le bilan hebdomadaire met en regard les tâches terminées, le temps de focus et le rythme de travail.", textEn: "The weekly review brings completed tasks, focus time and working rhythm together." },
 ];
@@ -18,7 +18,7 @@ export function LibOrgaCover({ en }: { en: boolean }) {
     </div>
     <div className="liborga-cover-screens" aria-hidden="true">
       <img className="liborga-screen-back" src={`${root}matrix.png`} alt="" loading="lazy" />
-      <img className="liborga-screen-front" src={`${root}today-libasse.png`} alt="" loading="lazy" />
+      <img className="liborga-screen-front" src={`${root}today.png`} alt="" loading="lazy" />
     </div>
   </div>;
 }

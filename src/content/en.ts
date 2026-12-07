@@ -229,7 +229,7 @@ export const contentEn: Content = {
       {
         title: "LibOrga — Task organisation",
         description:
-          "I built LibOrga to organise tasks by urgency and importance using the Eisenhower matrix. You can capture a task, move it between quadrants and see your day in a dedicated view. The application also includes a calendar, a focus timer and a weekly review.\n\nTask entry can recognise a date or priority in a sentence. You can also scan a paper list to turn it into tasks. The application uses Next.js and Supabase and can be installed on mobile as a PWA.",
+          "I built LibOrga to organise tasks by urgency and importance using the Eisenhower matrix. You can capture a task, move it between quadrants and see your day in a dedicated view. The application also includes a calendar, a focus timer and a weekly review.\n\nTask entry recognises a date or priority in a sentence, and a photo of a paper list, even a handwritten one, is read by a vision model that suggests tasks to review. Push notifications remind you of the day’s time slots, tasks due and the Sunday review.\n\nThe application uses Next.js and Supabase and can be installed on mobile as a PWA. I then moved it from Supabase Cloud and Vercel to a self-hosted Supabase on my VPS, with Docker, a data copy that can be rehearsed and a script that checks every table.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -238,12 +238,12 @@ export const contentEn: Content = {
           "Supabase",
           "PostgreSQL",
           "RLS",
-          "tesseract.js",
+          "Web Push",
           "PWA",
-          "Vercel",
+          "Docker",
         ],
-        repo: "https://github.com/libasselaye/LibOrga",
-        demo: "https://liborga.vercel.app",
+        repo: "#",
+        demo: "https://liborga.libasse.tech",
       },
       {
         title: "Libfuel — Food tracking",
@@ -261,7 +261,7 @@ export const contentEn: Content = {
           "Vitest",
           "Edge Functions",
         ],
-        repo: "https://github.com/libasselaye/Libfuel",
+        repo: "#",
         demo: "https://libfuel.vercel.app",
       },
       {
@@ -307,25 +307,25 @@ export const contentEn: Content = {
         demo: "#",
       },
       {
-        title: "LiBrain — Personal AI assistant",
+        title: "LiBrain — Personal cockpit",
         description:
-          "LiBrain is an assistant for managing email, calendars, contacts and finances through written requests. I connected four specialised agents to Gmail, Google Calendar and Airtable, using n8n to assign tasks.\n\nThe interface is built with React. LiteLLM centralises model calls, tracks their cost and switches providers when a service is unavailable. The application is deployed with Docker and Traefik.",
+          "LiBrain brings my finances, the invoicing of my freelance activity, my email, calendar, LibOrga tasks and server status together in a single application. The “Today” screen sums up the key figures and what is left to handle, and a brief arrives every morning as a notification.\n\nYou can chat with LiBrain: it reads this data and cites its sources in every answer. Emails are sorted every fifteen minutes, with a summary and a suggested reply, and invoices are generated as PDFs and saved as Gmail drafts. The AI only makes suggestions: nothing is sent or paid without approval.\n\nThis second version replaces the first one, which was built with n8n agents. It uses Next.js and PostgreSQL, goes through LiteLLM to choose the AI model and can be installed as a PWA on Mac, iPad and iPhone. An MCP server also lets me query the same data from Claude.",
         tags: [
+          "Next.js 16",
           "React 19",
-          "Vite 7",
           "TypeScript",
-          "React Router",
           "Tailwind CSS v4",
-          "Supabase Auth",
-          "n8n",
+          "PostgreSQL",
+          "Better Auth",
           "LiteLLM",
-          "Docker Compose",
+          "Google OAuth",
+          "Web Push",
+          "MCP",
+          "Docker",
           "Traefik",
-          "Groq",
-          "DeepSeek",
         ],
-        repo: "https://github.com/libasselaye/librain",
-        demo: "http://72.62.186.157:8084/",
+        repo: "#",
+        demo: "#",
       },
       {
         title: "Portfolio — Website and AI assistant",
@@ -463,7 +463,7 @@ export const contentEn: Content = {
       {
         title: "Knowledge — Private tutoring",
         description:
-          "Knowledge brings learning follow-up and tutor matching together for private tutoring. Teachers schedule lessons, share resources, set homework and track each student’s progress by skill. Students, parents and teachers each have their own space and credentials; a parent creates and manages the account of a child under 18. A public marketplace lets families search for a teacher, read their profile and send a request.\n\nThe API uses NestJS with Prisma and PostgreSQL, and the website uses Next.js. Uploaded files are stored on Cloudflare R2. I also built a back office with an activity log, and sessions that can be reviewed and revoked one by one. Everything runs on a VPS with Docker and Traefik.",
+          "Knowledge brings learning follow-up and tutor matching together for private tutoring. Teachers schedule lessons, share resources, set homework and track each student’s progress by skill. Students, parents and teachers each have their own space and credentials; a parent creates and manages the account of a child under 18. A public marketplace lets families search for a teacher, read their profile and send a request. Homework and resources accept a file from the computer, a link or a document already in the application.\n\nThe API uses NestJS with Prisma and PostgreSQL, and the website uses Next.js. Uploaded files are stored on Cloudflare R2. I also built a back office with an activity log, and sessions that can be reviewed and revoked one by one. Everything runs on a VPS with Docker and Traefik.",
         tags: [
           "NestJS",
           "Prisma",
@@ -482,7 +482,7 @@ export const contentEn: Content = {
       {
         title: "LibTicket — Ticket tracking",
         description:
-          "I built LibTicket to track requests from the clients whose projects I manage. I create a project and send an invitation link: the client opens it, gives their name, with no password, then reports a bug or a request with screenshots. On my side, I sort, assign and move tickets across a five-column board.\n\nThe application uses Next.js and PostgreSQL, with only four runtime dependencies. Sessions are limited to 90 days and only a hash of each token is stored. Every night, the database and the screenshots are backed up on the server and on Cloudflare R2.",
+          "I built LibTicket to track requests from the clients whose projects I manage. I create a project and send an invitation link: the client opens it, gives their name, with no password, then reports a bug or a request with screenshots. On my side, I sort, assign and move tickets across a five-column board. Invited clients have the same actions as I do on their project’s tickets, and the history keeps the exact date and time of every change.\n\nThe application uses Next.js and PostgreSQL, with only four runtime dependencies. Sessions are limited to 90 days and only a hash of each token is stored. Every night, the database and the screenshots are backed up on the server and on Cloudflare R2.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -498,7 +498,7 @@ export const contentEn: Content = {
       {
         title: "OpenStudio — Image and video studio",
         description:
-          "OpenStudio is a self-hosted studio for generating images and videos. A single router gives access to models from Gemini, OpenAI, Anthropic and Kling. You build a prompt from presets, compare takes on a contact sheet, keep characters consistent from one image to the next and assemble the shots of a storyboard.\n\nThe cost of each generation is estimated before it starts, and a budget cap blocks unexpected spending. By default, the application runs with a mock provider, so it can be developed and tested without spending anything. It uses Next.js, SQLite with Drizzle, a job queue that can resume, and ffmpeg for editing.",
+          "OpenStudio is a self-hosted studio for generating images and videos. A single router gives access to models from Gemini, OpenAI, Anthropic and Kling. You build a prompt from presets, compare takes on a contact sheet, keep characters consistent from one image to the next and assemble the shots of a storyboard.\n\nI then added a “Shorts” studio that takes a short video through six steps, from script to exported edit, via shot breakdown, keyframes, videos, voice and music. An audio studio produces voices and music, an avatar mode makes a character speak, and tools let you reframe, extend or retouch an image or a video.\n\nThe cost of each generation is estimated before it starts, and a budget cap blocks unexpected spending. By default, the application runs with a mock provider, so it can be developed and tested without spending anything. It uses Next.js, SQLite with Drizzle, a job queue that can resume, and ffmpeg for editing.",
         tags: [
           "Next.js 16",
           "TypeScript",
@@ -518,7 +518,7 @@ export const contentEn: Content = {
       {
         title: "LibMedoc (Aminteu) — Medication tracking",
         description:
-          "LibMedoc, known to its users as Aminteu, lets a family track a relative’s medication and oxygen sessions together. Each person signs in with a personal code and ticks off a dose; every open screen updates live. Reminders and alerts arrive as notifications when a dose is late.\n\nThe rules are enforced by PostgreSQL: a dose can only be recorded once, two oxygen sessions cannot overlap, and nothing is deleted, only cancelled with a reason. The server uses Node.js with Fastify and the interface is a PWA built without a framework. An n8n workflow copies the log to a Google Sheet, and releases go live without downtime.",
+          "LibMedoc, known to its users as Aminteu, lets a family track a relative’s medication and oxygen sessions together. Each person signs in with a personal code and ticks off a dose; every open screen updates live. Reminders and alerts arrive as notifications when a dose is late. Appointments and medical tests have their own tab, with reminders, and anyone can leave a note on a dose.\n\nThe rules are enforced by PostgreSQL: a dose can only be recorded once, two oxygen sessions cannot overlap, and nothing is deleted, only cancelled with a reason. The server uses Node.js with Fastify and the interface is a PWA built without a framework. An n8n workflow copies the log to a Google Sheet, and releases go live without downtime.",
         tags: [
           "Node.js 22",
           "Fastify",
@@ -564,6 +564,30 @@ export const contentEn: Content = {
           "SerenityRituals is the landing page of an energy healing practice. It presents the practitioner, her services, how a session works, testimonials and an FAQ, with appointment booking through Calendly.\n\nThe site is static and has no build step: React and Babel are loaded from a CDN and the components are compiled in the browser.",
         tags: ["React 18", "Babel Standalone", "HTML", "CSS", "Calendly"],
         repo: "https://github.com/libasselaye/serenityrituals",
+        demo: "#",
+      },
+      {
+        title: "Daily AI news digest with n8n",
+        description:
+          "Every morning at 6:30, this n8n workflow reads the last 24 hours of AI news: official blogs, release notes, Reddit, YouTube channels and Hacker News. It removes duplicates and anything already sent, then ranks topics by traction.\n\nA language model turns them into five short-video ideas, each with a summary, a “real or hype” verdict, two hooks and a 45 to 60-second outline. The report arrives around 7am by email or on Telegram. Every source carries a reference the model must cite, which stops it from inventing a link.",
+        tags: ["n8n", "Claude API", "LiteLLM", "RSS", "Reddit", "YouTube", "Hacker News", "Telegram", "Gmail"],
+        repo: "#",
+        demo: "#",
+      },
+      {
+        title: "Short-form video production with HyperFrames",
+        description:
+          "For my videos about AI, I analysed the structure of a reel format that works: hook, pacing, visual inserts and captions. I turned it into a written method: the reel formula, a script template, the insert style, captioning rules and a pre-publication checklist.\n\nI then made a presentation video of about one minute with HyperFrames, which renders animated HTML pages to video. Editing can continue in DaVinci Resolve, which I drive from Claude through an MCP server.",
+        tags: ["HyperFrames", "HTML", "DaVinci Resolve", "MCP", "Remotion", "Video editing"],
+        repo: "#",
+        demo: "#",
+      },
+      {
+        title: "Showcase website — Takeaway restaurant",
+        description:
+          "I built the website of a small roast-chicken takeaway restaurant in the Var. All the content, from the menu to opening hours, comes from a single configuration file: a Node script generates the static pages, the sitemap, the sharing image and the structured data read by Google.\n\nThe site is published on Netlify. I also wrote a guide for the Google Business profile and Search Console, and a calendar generator that suggests thirty days of Instagram and TikTok posts, with the filming idea, hook and caption.",
+        tags: ["HTML", "CSS", "Node.js", "Schema.org", "Local SEO", "Netlify"],
+        repo: "#",
         demo: "#",
       },
     ],

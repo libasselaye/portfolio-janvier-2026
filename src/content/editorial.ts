@@ -1,11 +1,11 @@
 export type ProjectCategory = "all" | "product" | "ai" | "data";
 // Stable source indices keep the complete FR/EN project catalogue intact.
 export const projectOrder = [
-  19, 0, 20, 22, 21, 1, 23, 4, 2, 3, 24, 25, 7, 6, 8, 9, 10, 11, 12, 5,
-  13, 14, 15, 16, 17, 18,
+  4, 0, 21, 19, 20, 22, 1, 2, 23, 3, 26, 27, 28, 24, 25, 7, 6, 8, 9, 10,
+  11, 12, 5, 13, 14, 15, 16, 17, 18,
 ];
 export const projectCategory = (index: number): ProjectCategory =>
-  [0, 1, 5, 18, 19, 20, 22, 24, 25].includes(index)
+  [0, 1, 5, 18, 19, 20, 22, 24, 25, 28].includes(index)
     ? "product"
     : [7, 13, 14, 15, 16, 17, 23].includes(index)
       ? "data"
@@ -44,9 +44,9 @@ export const featured: Record<
   "4": {
     name: "LiBrain",
     kind: "brain",
-    fr: "Gérer ses emails et son agenda avec un assistant IA.",
-    en: "Manage email and calendar with an AI assistant.",
-    tags: ["Agents IA", "n8n", "LiteLLM"],
+    fr: "Piloter ses finances, ses mails et son agenda depuis un seul écran.",
+    en: "Run finances, email and calendar from a single screen.",
+    tags: ["Next.js", "PostgreSQL", "LiteLLM"],
   },
   "19": {
     name: "Knowledge",
@@ -93,7 +93,7 @@ export const editorial = {
       "Des applications personnelles, des automatisations et des travaux d’analyse. Chaque fiche présente le fonctionnement du projet et les outils utilisés.",
     filters: ["Tous les projets", "Applications web", "Agents IA", "Data & ML"],
     details: "Voir le projet",
-    allProjects: "Voir les 26 projets",
+    allProjects: "Voir les 29 projets",
     otherProjects: "Autres projets",
     fewerProjects: "Afficher la sélection",
     illustration:
@@ -232,7 +232,7 @@ export const editorial = {
       "Personal applications, automation workflows and data analysis projects. Each overview explains what the project does and which tools I used.",
     filters: ["All projects", "Web applications", "AI agents", "Data & ML"],
     details: "View project",
-    allProjects: "View all 26 projects",
+    allProjects: "View all 29 projects",
     otherProjects: "Other projects",
     fewerProjects: "Show selected projects",
     illustration:

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import type { ReactNode } from "react";
 import "./ProductShowcase.css";
 
 export type Product =
@@ -11,6 +12,15 @@ export type Product =
   | "aminteu";
 
 const base = `${import.meta.env.BASE_URL}projects/`;
+
+function PhoneFrame({ className, children }: { className?: string; children: ReactNode }) {
+  return <div className={`phone-frame${className ? ` ${className}` : ""}`}>
+    <div className="phone-screen">
+      <div className="phone-status" aria-hidden="true"><span>9:41</span><i className="phone-island" /><span className="phone-indicators" /></div>
+      {children}
+    </div>
+  </div>;
+}
 const products: Record<
   Product,
   {
@@ -67,17 +77,16 @@ const products: Record<
   librain: {
     name: "LiBrain",
     root: `${base}librain/`,
-    cover: ["overview", "calendar"],
+    cover: ["today", "finances"],
     layout: "desktop",
-    tone: "dark",
-    taglineFr: "Un message, quatre agents.",
-    taglineEn: "One message, four agents.",
-    titleFr: "Une demande, le bon agent.",
-    titleEn: "One request, the right agent.",
+    tone: "light",
+    taglineFr: "Un écran pour tout piloter.",
+    taglineEn: "One screen to run it all.",
+    titleFr: "Les chiffres, puis les actions.",
+    titleEn: "The figures, then the actions.",
     screens: [
-      { file: "overview", fr: "L’assistant", en: "Assistant", textFr: "L’accueil rassemble les demandes et donne une vue rapide des emails, rendez-vous et dépenses.", textEn: "The home screen brings requests together with a quick view of emails, meetings and expenses." },
-      { file: "emails", fr: "Les emails", en: "Emails", textFr: "L’agent email repère les messages prioritaires et prépare les réponses à valider.", textEn: "The email agent identifies priority messages and prepares replies for review." },
-      { file: "calendar", fr: "Le calendrier", en: "Calendar", textFr: "L’agent calendrier vérifie les disponibilités et prépare les rendez-vous depuis la conversation.", textEn: "The calendar agent checks availability and prepares meetings from the conversation." },
+      { file: "today", fr: "Aujourd’hui", en: "Today", textFr: "Trésorerie, sommes à encaisser et opérations à classer, avec l’agenda et l’activité de la nuit.", textEn: "Cash, amounts to collect and transactions to sort, alongside the calendar and overnight activity." },
+      { file: "finances", fr: "Les finances", en: "Finances", textFr: "Entrées, sorties et dépenses par catégorie, mois par mois, à partir des relevés importés.", textEn: "Income, spending and expenses by category, month by month, from imported statements." },
     ],
   },
   knowledge: {
@@ -115,7 +124,7 @@ const products: Record<
   openstudio: {
     name: "OpenStudio",
     root: `${base}openstudio/`,
-    cover: ["director", "images"],
+    cover: ["home", "shorts"],
     layout: "desktop",
     tone: "light",
     taglineFr: "Écrire, générer, assembler.",
@@ -123,15 +132,15 @@ const products: Record<
     titleFr: "Du prompt au montage.",
     titleEn: "From prompt to final cut.",
     screens: [
-      { file: "images", fr: "Les images", en: "Images", textFr: "Le coût est estimé avant chaque génération, puis les prises se comparent dans la galerie.", textEn: "The cost is estimated before each generation, then takes are compared in the gallery." },
-      { file: "director", fr: "Le storyboard", en: "Storyboard", textFr: "Un projet enchaîne ses plans, avec leur durée, leur état et le budget engagé.", textEn: "A project lines up its shots, with their duration, status and committed budget." },
-      { file: "costs", fr: "Les coûts", en: "Costs", textFr: "Les dépenses sont suivies par modèle et par projet, avec un budget quotidien et mensuel.", textEn: "Spending is tracked by model and by project, with daily and monthly budgets." },
+      { file: "home", fr: "L’accueil", en: "Home", textFr: "Un lanceur rassemble les studios : image, vidéo, voix et musique, Shorts, effets caméra et storyboard.", textEn: "A launcher brings the studios together: image, video, voice and music, Shorts, camera effects and storyboard." },
+      { file: "shorts", fr: "Le studio Shorts", en: "Shorts studio", textFr: "Une vidéo courte avance en six étapes, du script au montage, ici avec les images clés de chaque plan.", textEn: "A short video moves through six steps, from script to edit, shown here with each shot’s keyframes." },
+      { file: "video", fr: "La vidéo", en: "Video", textFr: "Le studio vidéo crée, prolonge ou modifie un clip, et garde chaque prise dans un fil consultable.", textEn: "The video studio creates, extends or edits a clip, and keeps every take in a searchable feed." },
     ],
   },
   aminteu: {
     name: "LibMedoc (Aminteu)",
     root: `${base}aminteu/`,
-    cover: ["today", "history"],
+    cover: ["today", "appointments"],
     layout: "mobile",
     tone: "light",
     taglineFr: "Donner, cocher, partager.",
@@ -139,9 +148,9 @@ const products: Record<
     titleFr: "Chaque prise, vue par tous.",
     titleEn: "Every dose, seen by everyone.",
     screens: [
-      { file: "today", fr: "La journée", en: "Today", textFr: "L’oxygène et les médicaments du jour, avec l’heure et le nom de la personne qui a coché.", textEn: "The day’s oxygen and medication, with the time and the name of the person who ticked." },
-      { file: "history", fr: "Le journal", en: "Log", textFr: "Chaque action est signée et horodatée ; rien ne se supprime.", textEn: "Every action is signed and timestamped; nothing is deleted." },
-      { file: "treatment", fr: "Le traitement", en: "Treatment", textFr: "Les médicaments, leurs doses et les horaires du matin, du midi et du soir.", textEn: "Medication, doses and the morning, midday and evening times." },
+      { file: "today", fr: "La journée", en: "Today", textFr: "Les médicaments du matin, du midi et du soir, avec l’heure et le nom de la personne qui a coché.", textEn: "Morning, midday and evening medication, with the time and the name of the person who ticked it." },
+      { file: "appointments", fr: "Les rendez-vous", en: "Appointments", textFr: "Rendez-vous et examens à venir ou passés ; un rendez-vous annulé reste visible avec son motif.", textEn: "Upcoming and past appointments and tests; a cancelled appointment stays visible with its reason." },
+      { file: "history", fr: "Le journal", en: "Log", textFr: "Chaque action est signée et horodatée, y compris les mots laissés sur une prise.", textEn: "Every action is signed and timestamped, including notes left on a dose." },
     ],
   },
 };
@@ -155,7 +164,9 @@ export function ProductScreenshotCover({ product, en }: { product: Product; en: 
       <small>{en ? "Real screenshots · Demo data" : "Captures réelles · Données de démo"}</small>
     </div>
     <div className="screenshot-cover-media" aria-hidden="true">
-      {item.cover.map((file, index) => <img key={file} className={`cover-shot cover-shot-${index + 1}`} src={`${item.root}${file}.png`} alt="" loading="lazy" />)}
+      {item.cover.map((file, index) => item.layout === "mobile"
+        ? <PhoneFrame key={file} className={`cover-shot cover-shot-${index + 1}`}><img src={`${item.root}${file}.png`} alt="" loading="lazy" /></PhoneFrame>
+        : <img key={file} className={`cover-shot cover-shot-${index + 1}`} src={`${item.root}${file}.png`} alt="" loading="lazy" />)}
     </div>
   </div>;
 }
@@ -176,7 +187,9 @@ export default function ProductShowcase({ product, en }: { product: Product; en:
     </div>
     <figure className={`is-${item.layout}`}>
       <a href={`${item.root}${screen.file}.png`} target="_blank" rel="noopener noreferrer" aria-label={en ? `Enlarge: ${screen.en} (new tab)` : `Agrandir : ${screen.fr} (nouvel onglet)`}>
-        <img src={`${item.root}${screen.file}.png`} alt={en ? `${item.name} — ${screen.en}, demo data` : `${item.name} — ${screen.fr}, données de démonstration`} />
+        {item.layout === "mobile"
+          ? <PhoneFrame><img src={`${item.root}${screen.file}.png`} alt={en ? `${item.name} — ${screen.en}, demo data` : `${item.name} — ${screen.fr}, données de démonstration`} /></PhoneFrame>
+          : <img src={`${item.root}${screen.file}.png`} alt={en ? `${item.name} — ${screen.en}, demo data` : `${item.name} — ${screen.fr}, données de démonstration`} />}
       </a>
       <figcaption aria-live="polite"><span>{en ? screen.textEn : screen.textFr}</span><a href={`${item.root}${screen.file}.png`} target="_blank" rel="noopener noreferrer">{en ? "View full size ↗" : "Voir en grand ↗"}</a></figcaption>
     </figure>
