@@ -6,7 +6,7 @@ const root = `${import.meta.env.BASE_URL}projects/liborga/`;
 const screens = [
   { file: "today", fr: "La journée", en: "Today", textFr: "La tâche du moment, la suite de la journée et le planning heure par heure.", textEn: "The task at hand, the rest of the day and an hour-by-hour plan." },
   { file: "matrix", fr: "Les priorités", en: "Priorities", textFr: "La matrice d’Eisenhower aide à distinguer ce qui est urgent de ce qui est important.", textEn: "The Eisenhower matrix helps distinguish urgent work from important work." },
-  { file: "bilan", fr: "Le bilan", en: "Review", textFr: "Le bilan hebdomadaire met en regard les tâches terminées, le temps de focus et le rythme de travail.", textEn: "The weekly review brings completed tasks, focus time and working rhythm together." },
+  { file: "canvas", fr: "Le canevas", en: "Canvas", textFr: "Toutes les tâches réparties par projet sur un grand plan de travail ; on les glisse sur la matrice pour les classer.", textEn: "Every task laid out by project on a large board; drag them onto the matrix to sort them." },
 ];
 
 export function LibOrgaCover({ en }: { en: boolean }) {
