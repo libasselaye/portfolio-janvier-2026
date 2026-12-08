@@ -224,12 +224,12 @@ export const contentEn: Content = {
   projects: {
     title: "Projects",
     subtitle:
-      "Personal applications, automation workflows and data analysis projects. Each overview explains what the project does and which tools I used.",
+      "Personal applications, automations and data analysis projects. Each overview simply explains what the project does.",
     items: [
       {
         title: "LibOrga — Task organisation",
         description:
-          "I built LibOrga to organise tasks by urgency and importance using the Eisenhower matrix. You can capture a task, move it between quadrants and see your day in a dedicated view. The application also includes a calendar, a focus timer and a weekly review.\n\nTask entry recognises a date or priority in a sentence, and a photo of a paper list, even a handwritten one, is read by a vision model that suggests tasks to review. Push notifications remind you of the day’s time slots, tasks due and the Sunday review.\n\nThe application uses Next.js and Supabase and can be installed on mobile as a PWA. I then moved it from Supabase Cloud and Vercel to a self-hosted Supabase on my VPS, with Docker, a data copy that can be rehearsed and a script that checks every table.",
+      "LibOrga is my app for organising tasks with the Eisenhower matrix. The idea: each task is sorted by two questions, is it urgent, is it important? That gives four boxes, which tell you straight away what to do first and what can wait. You move a task from one box to another with a single gesture, and the “Today” view shows the task at hand, the rest of the day and an hour-by-hour plan.\n\nTo add a task, I just type a sentence like “call the garage tomorrow” and the app picks up the date and the priority. I can also take a photo of a paper list, even a handwritten one, and it suggests tasks for me to confirm. A timer helps me stay focused, notifications remind me of what is coming up, and every Sunday a review shows me what I got done during the week.\n\nIt installs on a phone like a real app, and I moved it to my own server so it no longer depends on outside services.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -248,7 +248,7 @@ export const contentEn: Content = {
       {
         title: "Libfuel — Food tracking",
         description:
-          "Libfuel lets you log meals and track calories, macronutrients and weight. You can search the CIQUAL and Open Food Facts databases, scan a barcode or use a photo to estimate foods and quantities.\n\nI built the daily log, reusable recipes and weekly statistics with React and Supabase. A vision model analyses photos from an Edge Function. Calorie needs are calculated from the user’s profile and updated after each weigh-in. The application was first called LibCalPilot.",
+          "Libfuel is my food tracking app. I log what I eat throughout the day, and it shows me how many calories I have left, broken down into protein, carbs and fat.\n\nTo add a food, I have a choice: search for it in the CIQUAL and Open Food Facts databases, scan its barcode, or take a photo of my plate so an AI can estimate what is on it and how much. I can also save my recipes so I don’t have to enter everything again.\n\nMy calorie target is calculated from my profile and updates every time I weigh myself. The weekly stats and the weight curve help me see whether my habits are heading in the right direction. The app was first called LibCalPilot.",
         tags: [
           "React 19",
           "Vite",
@@ -267,7 +267,7 @@ export const contentEn: Content = {
       {
         title: "LibLeadIN — B2B prospecting",
         description:
-          "LibLeadIN brings prospect research, contact details and outreach tracking into one application. It drafts personalised messages from the information collected and lets users preview them before sending.\n\nI connected the Next.js interface to four n8n workflows for research, email preparation, sending and retrieving contacts. Data is stored in Google Sheets, and a dashboard displays statuses and recent activity.",
+          "LibLeadIN is a prospecting tool for finding new clients. I describe the companies I am looking for, and it finds the people to contact and gathers their details.\n\nBased on what it has learned about each prospect, it writes a personalised message that I can read and edit before sending. Everything is stored in a spreadsheet, and a dashboard shows me where each contact stands and what has happened recently.\n\nBehind the scenes, four n8n automations share the work: research, email drafting, sending and contact tracking.",
         tags: [
           "Next.js",
           "n8n",
@@ -286,7 +286,7 @@ export const contentEn: Content = {
       {
         title: "LibJobPilot — Job search",
         description:
-          "I built LibJobPilot around the search for data and AI roles. It collects vacancies from LinkedIn, Indeed and Glassdoor, then compares them with a candidate’s profile. A Kanban board tracks applications and follow-ups.\n\nFive n8n workflows handle job collection, evaluation and tracking. Playwright automates application steps on Indeed and Glassdoor. The interface uses React, with data stored in Supabase.",
+          "I built LibJobPilot during my search for a job in data and AI, to save time sorting through offers. It collects listings from LinkedIn, Indeed and Glassdoor, then an AI compares them with my profile and tells me which ones are really worth it.\n\nI then follow each application on a board, from sending it to getting an answer, along with the follow-ups to do. On Indeed and Glassdoor, some application steps even fill themselves in.",
         tags: [
           "React 19",
           "Vite 6",
@@ -309,7 +309,7 @@ export const contentEn: Content = {
       {
         title: "LiBrain — Personal cockpit",
         description:
-          "LiBrain brings my finances, the invoicing of my freelance activity, my email, calendar, LibOrga tasks and server status together in a single application. The “Today” screen sums up the key figures and what is left to handle, and a brief arrives every morning as a notification.\n\nYou can chat with LiBrain: it reads this data and cites its sources in every answer. Emails are sorted every fifteen minutes, with a summary and a suggested reply, and invoices are generated as PDFs and saved as Gmail drafts. The AI only makes suggestions: nothing is sent or paid without approval.\n\nThis second version replaces the first one, which was built with n8n agents. It uses Next.js and PostgreSQL, goes through LiteLLM to choose the AI model and can be installed as a PWA on Mac, iPad and iPhone. An MCP server also lets me query the same data from Claude.",
+          "LiBrain is my personal cockpit: a single app that brings together my finances, the invoicing for my freelance work, my email, my calendar, my LibOrga tasks and the status of my server. The “Today” screen shows me at a glance my cash position, what is still to be paid and what is coming up, and a summary arrives on my phone every morning.\n\nI can also talk to it. If I ask “how much did I spend on groceries this month?”, it looks for the answer in my data and shows me where it comes from. It sorts my email every fifteen minutes, suggests replies and prepares my invoices as PDFs, ready to send from Gmail. But the AI only makes suggestions: nothing is sent or paid without my approval.\n\nThis is the second version. The first one was built on n8n automations; this one is a real app that installs on my Mac, iPad and iPhone.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -330,7 +330,7 @@ export const contentEn: Content = {
       {
         title: "Portfolio — Website and AI assistant",
         description:
-          "This website presents my background and projects in French and English. I built it with React, Vite and Tailwind. The contact form and AI assistant connect to n8n workflows.\n\nI also set up email delivery, deployment on a VPS with Docker and Nginx, and updates from GitHub.",
+          "This is the site you are reading. It presents my background, my experience and my projects, in both French and English.\n\nAn AI assistant can answer visitors’ questions about my profile, and the contact form sends messages straight to my inbox. The site runs on my own server and updates as soon as I publish a change.",
         tags: ["React", "Vite", "Tailwind", "n8n", "Docker", "Nginx", "CI/CD"],
         repo: "#",
         demo: "#",
@@ -338,7 +338,7 @@ export const contentEn: Content = {
       {
         title: "Data extraction with n8n and DeepSeek",
         description:
-          "I created workflows that read PDFs and emails, extract the requested information and save it in Google Sheets. DeepSeek processes the content; n8n runs the steps and sends notifications. I also added error handling to identify failed operations.",
+          "A lot of information arrives in PDFs or emails, and copying it out by hand takes time. These automations read those documents, extract the requested information and file it neatly in a Google Sheet.\n\nThe DeepSeek AI reads the content and n8n chains the steps together. If a document fails, I get an alert so I can check what went wrong.",
         tags: ["n8n", "DeepSeek", "Agentic AI", "PDF", "Google Sheets"],
         repo: "#",
         demo: "#",
@@ -346,7 +346,7 @@ export const contentEn: Content = {
       {
         title: "Importing healthcare data into MariaDB",
         description:
-          "This Python script imports ViaTrajectoire / TND CSV archives into MariaDB. It maps files to the database schema, cleans values and handles duplicates and inconsistencies before import. I prepared it to run on a Linux server.",
+          "A Python script that loads health data, delivered as CSV files, into a MariaDB database. The files don’t always match the database format, so the script adapts them, cleans the values, handles duplicates and spots inconsistencies before loading. It runs on a Linux server.",
         tags: ["Python", "MariaDB", "CSV", "ETL", "Linux"],
         repo: "#",
         demo: "#",
@@ -354,7 +354,7 @@ export const contentEn: Content = {
       {
         title: "Generating advertising videos",
         description:
-          "I connected fal.ai to n8n to generate videos, and the OpenAI API to prepare their titles. The workflow waits for each generation to finish, saves the video in Google Drive and records the result in Google Sheets. This keeps track of processing without checking every API call manually.",
+          "An automation that produces advertising videos with AI. It generates the video with fal.ai and writes its title with OpenAI.\n\nA generation can take a while, so the workflow waits for it to finish, drops the video into Google Drive and logs the result in a spreadsheet. No more checking on each request by hand.",
         tags: [
           "fal.ai",
           "ChatGPT",
@@ -369,7 +369,7 @@ export const contentEn: Content = {
       {
         title: "Creating e-commerce product images",
         description:
-          "This workflow uses product information from Google Sheets to generate an image with Gemini Imagen. n8n sends the data, waits for the result, then saves the image in Google Drive and its link in the spreadsheet. I built the sequence of calls and generation tracking.",
+          "This automation creates images for an online shop’s products. It starts from a product’s details in a Google Sheet and asks Gemini Imagen to generate a picture.\n\nOnce the image is ready, it saves it to Google Drive and adds its link to the product’s row. That way, images for a whole catalogue can be prepared without making them one by one.",
         tags: [
           "Google AI Studio",
           "Gemini Imagen",
@@ -384,7 +384,7 @@ export const contentEn: Content = {
       {
         title: "Image generation and editing with n8n",
         description:
-          "I created a form for sending an image and an editing instruction to a Google AI Studio model. The n8n workflow prepares the files, calls the API and returns the generated images. It also supports several images in one request.",
+          "A small form for editing images with AI. You send one or more images with an instruction, such as “replace the background with a beach”, and a Google AI Studio model sends back the edited images. The n8n automation takes care of preparing the files and calling the model.",
         tags: [
           "n8n",
           "Google AI Studio",
@@ -399,7 +399,7 @@ export const contentEn: Content = {
       {
         title: "Aide-moi — Assistance application",
         description:
-          "In Aide-moi, users describe a problem and receive a response from DeepSeek. I built the interface with React and TypeScript and connected the form to an n8n workflow.\n\nThe project involved working through browser-to-server communication: webhooks, HTTP responses, CORS configuration and access to the local service through Cloudflare Tunnel.",
+          "Aide-moi is a simple app: you describe a problem in a form and an AI, DeepSeek, suggests an answer.\n\nAbove all, it is the project where I learned how a web interface talks to a server: how the request leaves the browser, how the server answers, and how to make a service running on my own computer reachable.",
         tags: ["React", "TypeScript", "n8n", "Cloudflare Tunnel", "DeepSeek"],
         repo: "#",
         demo: "#",
@@ -407,7 +407,7 @@ export const contentEn: Content = {
       {
         title: "AI assistant on Telegram",
         description:
-          "I built a Telegram assistant that can retrieve ERP data and trigger actions through Google APIs. Messages go through n8n; the Grok model interprets the request and the workflow calls the relevant tools before responding in Telegram.",
+          "A Telegram assistant you write to as you would to a colleague. You ask it for information or an action; the AI understands the request, fetches the data from the company’s management software or triggers the action in Google tools, then replies right in the chat.",
         tags: ["Telegram", "n8n", "Grok API", "Webhooks", "Automation"],
         repo: "#",
         demo: "#",
@@ -415,7 +415,7 @@ export const contentEn: Content = {
       {
         title: "Decision trees and random forests",
         description:
-          "For this supervised learning project, I implemented decision trees and random forests in Python. I then compared their results using validation metrics to study the differences between the models.",
+          "A machine learning project in which I programmed decision trees and random forests myself in Python. I then compared their results to understand when one does better than the other.",
         tags: ["Python", "ML", "Decision Trees", "Random Forests"],
         repo: "#",
         demo: "#",
@@ -423,7 +423,7 @@ export const contentEn: Content = {
       {
         title: "Research communities in DBLP",
         description:
-          "I analysed a graph of relationships between researchers using DBLP data to identify communities. Python visualisations show the resulting groups and the connections between them.",
+          "DBLP lists millions of computer science publications. From the links between researchers, I built a graph and looked for communities, meaning groups that are closely connected. Python visualisations make it possible to explore these groups and what links them.",
         tags: ["Graphs", "Visualization", "Python"],
         repo: "#",
         demo: "#",
@@ -431,7 +431,7 @@ export const contentEn: Content = {
       {
         title: "Clustering automotive data",
         description:
-          "I used principal component analysis and clustering to study an automotive dataset. The work involved reducing the number of dimensions and identifying groups of vehicles with similar characteristics.",
+          "Working with a car dataset, I used principal component analysis to summarise their many characteristics, then clustering to group together models that are alike.",
         tags: ["PCA", "Clustering", "Multivariate Analysis"],
         repo: "#",
         demo: "#",
@@ -439,7 +439,7 @@ export const contentEn: Content = {
       {
         title: "World Happiness Report analysis with SAS",
         description:
-          "I explored World Happiness Report data with SAS. The project includes statistical analyses and a report that presents the results in context.",
+          "The World Happiness Report ranks countries every year by how happy their people are. I explored this data with SAS and presented the results in a report that puts them in context.",
         tags: ["SAS", "Statistics", "BI"],
         repo: "#",
         demo: "#",
@@ -447,7 +447,7 @@ export const contentEn: Content = {
       {
         title: "Exploratory analysis with Python",
         description:
-          "This project explores datasets with several variables using Python and Pandas. I examine distributions and relationships between variables, then prepare a summary of the findings.",
+          "An exploration of several datasets with Python and Pandas. I look at how each variable is spread and how they relate to one another, then sum up what I learned.",
         tags: ["EDA", "Python", "Pandas"],
         repo: "#",
         demo: "#",
@@ -455,7 +455,7 @@ export const contentEn: Content = {
       {
         title: "Undergraduate project — Quiz application",
         description:
-          "For my final undergraduate project, I developed a quiz application with a question database, scoring logic and a results view. The project combines the user interface with data management.",
+          "My final undergraduate project: a quiz app. It draws questions from a database, keeps score as you answer and shows the results at the end. It was a chance to build both the interface and the data side.",
         tags: ["Fullstack", "UX", "Data"],
         repo: "#",
         demo: "#",
@@ -463,7 +463,7 @@ export const contentEn: Content = {
       {
         title: "Knowledge — Private tutoring",
         description:
-          "Knowledge brings learning follow-up and tutor matching together for private tutoring. Teachers schedule lessons, share resources, set homework and track each student’s progress by skill. Students, parents and teachers each have their own space and credentials; a parent creates and manages the account of a child under 18. A public marketplace lets families search for a teacher, read their profile and send a request. Homework and resources accept a file from the computer, a link or a document already in the application.\n\nThe API uses NestJS with Prisma and PostgreSQL, and the website uses Next.js. Uploaded files are stored on Cloudflare R2. I also built a back office with an activity log, and sessions that can be reviewed and revoked one by one. Everything runs on a VPS with Docker and Traefik.",
+          "Knowledge is a platform for private tutoring. Teachers plan their lessons, share resources, set homework and follow each student’s progress, skill by skill. Students, parents and teachers each have their own space, and it is the parent who creates and manages a minor child’s account.\n\nIt also helps families find a teacher: a public page lets them search by subject, compare profiles, prices and reviews, then send a request. For homework and resources, you can attach a file, a link or a document already in the app.",
         tags: [
           "NestJS",
           "Prisma",
@@ -482,7 +482,7 @@ export const contentEn: Content = {
       {
         title: "LibTicket — Ticket tracking",
         description:
-          "I built LibTicket to track requests from the clients whose projects I manage. I create a project and send an invitation link: the client opens it, gives their name, with no password, then reports a bug or a request with screenshots. On my side, I sort, assign and move tickets across a five-column board. Invited clients have the same actions as I do on their project’s tickets, and the history keeps the exact date and time of every change.\n\nThe application uses Next.js and PostgreSQL, with only four runtime dependencies. Sessions are limited to 90 days and only a hash of each token is stored. Every night, the database and the screenshots are backed up on the server and on Cloudflare R2.",
+          "I built LibTicket to keep track of requests from clients whose projects I manage, without email threads scattering everywhere. For each project, I send an invitation link: the client opens it, enters their name, and that’s it, no password to create. They can then report a bug or make a request, with screenshots.\n\nOn my side, I sort the tickets, assign them and move them along a five-column board, from “New” to “Done”. The client follows the progress and can act on their project’s tickets, and the history keeps the date and time of every change. The data is backed up every night.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -496,9 +496,9 @@ export const contentEn: Content = {
         demo: "https://libticket.libasse.tech",
       },
       {
-        title: "OpenStudio — Image and video studio",
+        title: "LibStudio — Image and video studio",
         description:
-          "OpenStudio is a self-hosted studio for generating images and videos. A single router gives access to models from Gemini, OpenAI, Anthropic and Kling. You build a prompt from presets, compare takes on a contact sheet, keep characters consistent from one image to the next and assemble the shots of a storyboard.\n\nI then added a “Shorts” studio that takes a short video through six steps, from script to exported edit, via shot breakdown, keyframes, videos, voice and music. An audio studio produces voices and music, an avatar mode makes a character speak, and tools let you reframe, extend or retouch an image or a video.\n\nThe cost of each generation is estimated before it starts, and a budget cap blocks unexpected spending. By default, the application runs with a mock provider, so it can be developed and tested without spending anything. It uses Next.js, SQLite with Drizzle, a job queue that can resume, and ffmpeg for editing.",
+          "The starting idea: to have my own Higgsfield. That kind of platform brings the best AI models for creating images and videos together; I wanted a studio of my own, running on my machine, connected directly to Gemini, OpenAI, Claude and Kling with my own keys, where I stay in control of what I spend. I started LibStudio in October, then gradually brought it closer to what Higgsfield offers, with my own design.\n\nToday, you can write a prompt from presets, compare several takes side by side, keep the same character from one image to the next and put shots together in a storyboard. A “Shorts” studio takes a short video through six steps, from script to final edit, with voice and music; an audio studio creates voices and music, and an avatar mode makes a character speak.\n\nSince every generation costs money, the app shows the price before starting and blocks anything over budget. By default, it runs with a simulated provider, so it can be tested without spending anything.",
         tags: [
           "Next.js 16",
           "TypeScript",
@@ -518,7 +518,7 @@ export const contentEn: Content = {
       {
         title: "LibMedoc (Aminteu) — Medication tracking",
         description:
-          "LibMedoc, known to its users as Aminteu, lets a family track a relative’s medication and oxygen sessions together. Each person signs in with a personal code and ticks off a dose; every open screen updates live. Reminders and alerts arrive as notifications when a dose is late. Appointments and medical tests have their own tab, with reminders, and anyone can leave a note on a dose.\n\nThe rules are enforced by PostgreSQL: a dose can only be recorded once, two oxygen sessions cannot overlap, and nothing is deleted, only cancelled with a reason. The server uses Node.js with Fastify and the interface is a PWA built without a framework. An n8n workflow copies the log to a Google Sheet, and releases go live without downtime.",
+          "LibMedoc, called Aminteu by the family who uses it, meets a real need: several people look after a relative’s medication and oxygen, and everyone needs to know who gave what, and when. Each person logs in with their own code; when someone ticks a dose, every phone updates straight away. If a dose is late, a notification alerts the family.\n\nAppointments and medical tests have their own tab, with reminders, and anyone can leave a note on a dose. Nothing is erased: a mistake is cancelled with a reason, and everything stays in the log, signed and timestamped. The same dose can’t be recorded twice, and two oxygen sessions can’t overlap.",
         tags: [
           "Node.js 22",
           "Fastify",
@@ -537,7 +537,7 @@ export const contentEn: Content = {
       {
         title: "Praxio — Healthcare professional registry",
         description:
-          "Praxio is a platform built for a training organisation that works with healthcare professionals. It builds a national registry of practitioners by cross-referencing several public sources, including the RPPS and the MSSanté directory. For each piece of data, it keeps the source, the verification date and a confidence score.\n\nI built the ingestion of the sources, the matching of records that refer to the same practitioner and a dashboard to review those matches. Each sales representative has a portfolio defined by profession and territory, with exports and a monitoring screen. The application uses Next.js and talks directly to PostgreSQL, without an ORM.",
+          "Praxio was built for a training organisation that works with healthcare professionals. Its goal: to build a national register of practitioners by cross-checking several public sources, such as the RPPS and the MSSanté directory. For each piece of information, you know where it comes from, when it was checked and how reliable it is.\n\nThe tricky part is that the same practitioner often appears in several sources: the app matches these records, and a dashboard lets you review the matches. Each sales rep has their own portfolio, set by profession and area, with exports and a tracking screen.",
         tags: [
           "Next.js 16",
           "React 19",
@@ -553,7 +553,7 @@ export const contentEn: Content = {
       {
         title: "Showcase website — Medical equipment",
         description:
-          "I designed the mock-up of a new website for a shop that rents and sells medical equipment. The client wanted to get straight to the point: a short menu, copy without repetition and, for each product, what it is for. The site has 25 pages, including thirteen product categories and advice articles. On the home page, a cutaway house is rendered in 3D with three.js.\n\nThe pages are generated by Python scripts from the content, then published on Netlify whenever the repository is updated.",
+          "I designed the mock-up of the new website for a shop that rents and sells medical equipment. The client wanted to get straight to the point: a short menu, no repetitive text and, for each product, what it is actually for.\n\nThe site has 25 pages, including thirteen product categories and advice articles. On the home page, a cutaway house is shown in 3D.",
         tags: ["HTML", "CSS", "JavaScript", "three.js", "Python", "Netlify"],
         repo: "#",
         demo: "#",
@@ -561,7 +561,7 @@ export const contentEn: Content = {
       {
         title: "SerenityRituals — Landing page",
         description:
-          "SerenityRituals is the landing page of an energy healing practice. It presents the practitioner, her services, how a session works, testimonials and an FAQ, with appointment booking through Calendly.\n\nThe site is static and has no build step: React and Babel are loaded from a CDN and the components are compiled in the browser.",
+          "The landing page of an energy healing practitioner. It introduces the practitioner, her services, how a session works, testimonials and answers to common questions.\n\nVisitors can book a session right from the page, through Calendly. The site is deliberately light: a single page, with no build tool.",
         tags: ["React 18", "Babel Standalone", "HTML", "CSS", "Calendly"],
         repo: "https://github.com/libasselaye/serenityrituals",
         demo: "#",
@@ -569,7 +569,7 @@ export const contentEn: Content = {
       {
         title: "Daily AI news digest with n8n",
         description:
-          "Every morning at 6:30, this n8n workflow reads the last 24 hours of AI news: official blogs, release notes, Reddit, YouTube channels and Hacker News. It removes duplicates and anything already sent, then ranks topics by traction.\n\nA language model turns them into five short-video ideas, each with a summary, a “real or hype” verdict, two hooks and a 45 to 60-second outline. The report arrives around 7am by email or on Telegram. Every source carries a reference the model must cite, which stops it from inventing a link.",
+          "I make short videos about AI, and keeping up with the news every day takes time. This automation does it for me: every morning at 6:30, it reads what happened in the last 24 hours on official blogs, release notes, Reddit, YouTube and Hacker News. It drops duplicates and anything I have already received, then ranks topics by how much interest they are getting.\n\nAround 7am, I get five video ideas by email or on Telegram, each with a summary, a “real or hype” verdict, two hooks and a 45 to 60-second outline. Every idea cites its sources, which stops the AI from making up a link.",
         tags: ["n8n", "Claude API", "LiteLLM", "RSS", "Reddit", "YouTube", "Hacker News", "Telegram", "Gmail"],
         repo: "#",
         demo: "#",
@@ -577,7 +577,7 @@ export const contentEn: Content = {
       {
         title: "Short-form video production with HyperFrames",
         description:
-          "For my videos about AI, I analysed the structure of a reel format that works: hook, pacing, visual inserts and captions. I turned it into a written method: the reel formula, a script template, the insert style, captioning rules and a pre-publication checklist.\n\nI then made a presentation video of about one minute with HyperFrames, which renders animated HTML pages to video. Editing can continue in DaVinci Resolve, which I drive from Claude through an MCP server.",
+          "For my videos about AI, I broke down a reel format that works: the hook in the first seconds, the pacing, the visuals that appear while I talk and the captions. I turned it into my own method, with a script template, captioning rules and a checklist before publishing.\n\nI then made a one-minute presentation video with HyperFrames, a tool that turns animated web pages into video. I can polish it in DaVinci Resolve, which I drive directly from Claude.",
         tags: ["HyperFrames", "HTML", "DaVinci Resolve", "MCP", "Remotion", "Video editing"],
         repo: "#",
         demo: "#",
@@ -585,7 +585,7 @@ export const contentEn: Content = {
       {
         title: "Showcase website — Takeaway restaurant",
         description:
-          "I built the website of a small roast-chicken takeaway restaurant in the Var. All the content, from the menu to opening hours, comes from a single configuration file: a Node script generates the static pages, the sitemap, the sharing image and the structured data read by Google.\n\nThe site is published on Netlify. I also wrote a guide for the Google Business profile and Search Console, and a calendar generator that suggests thirty days of Instagram and TikTok posts, with the filming idea, hook and caption.",
+          "The website of a small roast-chicken takeaway restaurant in the Var. All the content, from the menu to the opening hours, lives in a single file: editing it is enough to regenerate the pages, and the information is laid out so that Google understands it well.\n\nI also helped the restaurant beyond the website: a guide for its Google Business profile, and a thirty-day calendar of Instagram and TikTok posts, with the idea to film, the hook and the caption for each day.",
         tags: ["HTML", "CSS", "Node.js", "Schema.org", "Local SEO", "Netlify"],
         repo: "#",
         demo: "#",

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./ProductShowcase.css";
 import "./LibOrgaShowcase.css";
 
 const root = `${import.meta.env.BASE_URL}projects/liborga/`;
@@ -9,16 +10,13 @@ const screens = [
 ];
 
 export function LibOrgaCover({ en }: { en: boolean }) {
-  return <div className="product-visual liborga-cover">
-    <div className="liborga-cover-copy">
+  return <div className="product-visual screenshot-cover screenshot-cover-liborga is-desktop is-light">
+    <div className="screenshot-cover-copy liborga-cover-copy">
       <span className="eyebrow">LIBORGA / {en ? "THE APPLICATION" : "L’APPLICATION"}</span>
-      <strong>{en ? "Make room for what matters." : "Faire place à l’essentiel."}</strong>
-      <span>{en ? "Prioritise. Plan. Make progress." : "Prioriser. Planifier. Avancer."}</span>
       <small>{en ? "Real screenshots · Demo data" : "Captures réelles · Données de démo"}</small>
     </div>
-    <div className="liborga-cover-screens" aria-hidden="true">
-      <img className="liborga-screen-back" src={`${root}matrix.png`} alt="" loading="lazy" />
-      <img className="liborga-screen-front" src={`${root}today.png`} alt="" loading="lazy" />
+    <div className="screenshot-cover-media" aria-hidden="true">
+      {screens.map((screen, index) => <img key={screen.file} className={`cover-shot cover-shot-${index + 1}`} src={`${root}${screen.file}.png`} alt="" loading="lazy" />)}
     </div>
   </div>;
 }
