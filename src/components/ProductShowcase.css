@@ -4,15 +4,21 @@
 .screenshot-cover-copy small{white-space:nowrap}
 .screenshot-cover-media{flex:1;min-height:0;width:100%;position:relative;container-type:size}
 .cover-shot{position:absolute;object-fit:cover;object-position:top left;border-radius:8px;opacity:1;transform:none;box-shadow:0 12px 26px #00000033}
-.phone-frame{container-type:inline-size;box-sizing:border-box}
-.phone-tile{padding:6cqw;border-radius:15cqw;background:radial-gradient(120% 70% at 0% 0%,var(--phone-a) 0%,transparent 62%),radial-gradient(120% 70% at 100% 100%,var(--phone-a) 0%,transparent 62%),var(--phone-b);box-shadow:0 1.5cqw 6cqw #00000026;box-sizing:border-box}
-.phone-screen{position:relative;overflow:hidden;border-radius:10cqw;background:#fff;display:flex;flex-direction:column}
-.phone-status{flex:0 0 auto;height:9cqw;display:flex;align-items:center;justify-content:space-between;padding:0 7cqw 0 9cqw;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;font-size:4cqw;font-weight:600;letter-spacing:-.01em;color:#111}
-.phone-icons{display:flex;align-items:center;gap:1.2cqw}
-.phone-icons svg{height:3.2cqw;width:auto}
+.phone-frame{container-type:inline-size;position:relative;box-sizing:border-box}
+.phone-body{position:relative;padding:4.2cqw;border-radius:16cqw;background:#0b0b0c;box-shadow:0 0 0 .35cqw #9a9aa0,0 0 0 .7cqw #2c2c2e,inset 0 0 0 .5cqw #1c1c1e,0 4cqw 9cqw #00000040;box-sizing:border-box}
+.phone-btn{position:absolute;width:.9cqw;background:#2c2c2e;box-shadow:inset 0 0 0 .15cqw #8e8e93}
+.phone-btn-action,.phone-btn-vol-up,.phone-btn-vol-down{left:-1.3cqw;border-radius:.6cqw 0 0 .6cqw}
+.phone-btn-action{top:19%;height:6%}
+.phone-btn-vol-up{top:28%;height:11%}
+.phone-btn-vol-down{top:41%;height:11%}
+.phone-btn-power{right:-1.3cqw;top:30%;height:16%;border-radius:0 .6cqw .6cqw 0}
+.phone-screen{position:relative;overflow:hidden;border-radius:12cqw;background:#fff;display:flex;flex-direction:column}
+.phone-status{position:relative;flex:0 0 auto;height:12cqw;display:flex;align-items:center;justify-content:space-between;padding:0 7.5cqw 0 10cqw;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;font-size:4.6cqw;font-weight:600;color:#111}
+.phone-icons{display:flex;align-items:center;gap:1.4cqw}
+.phone-icons svg{height:3.4cqw;width:auto}
+.phone-island{position:absolute;left:50%;top:2.6cqw;transform:translateX(-50%);width:28cqw;height:8.2cqw;border-radius:5cqw;background:#000}
 .phone-frame img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
-.phone-home{flex:0 0 auto;height:6cqw;display:grid;place-items:center;background:#fff}
-.phone-home i{display:block;width:36%;height:1.3cqw;border-radius:1cqw;background:#111}
+.phone-home{position:absolute;left:50%;bottom:2cqw;transform:translateX(-50%);width:34cqw;height:1.3cqw;border-radius:1cqw;background:#111;opacity:.85}
 .screenshot-cover.is-desktop{--shot-w:min(76cqw,110cqh)}
 .screenshot-cover.is-desktop .cover-shot{width:var(--shot-w);height:auto;aspect-ratio:16/10;border:3px solid #3a4160}
 .screenshot-cover.is-desktop.is-light .cover-shot{border-color:#fff}
@@ -48,9 +54,9 @@
 .screenshot-gallery figcaption span{max-width:450px}
 .screenshot-gallery figcaption a{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
 
-.screenshot-cover-libfuel,.screenshot-gallery-libfuel{--product-text:#4a1d08;--phone-a:#e8643a;--phone-b:#f7d7c2;background:#f6ece4;color:var(--product-text)}
+.screenshot-cover-libfuel,.screenshot-gallery-libfuel{--product-text:#4a1d08;background:#f6ece4;color:var(--product-text)}
 .screenshot-gallery-libfuel{--figure-bg:#eeddd0}
-.screenshot-cover-aminteu,.screenshot-gallery-aminteu{--product-text:#0b454b;--phone-a:#2c8a91;--phone-b:#cfe7e6;background:#e3efef;color:var(--product-text)}
+.screenshot-cover-aminteu,.screenshot-gallery-aminteu{--product-text:#0b454b;background:#e3efef;color:var(--product-text)}
 .screenshot-gallery-aminteu{--figure-bg:#d3e5e5}
 .screenshot-cover-knowledge,.screenshot-gallery-knowledge{--product-text:#3b2d27;background:#dccfc2;color:var(--product-text)}
 .screenshot-gallery-knowledge{--figure-bg:#cfc0b1}
