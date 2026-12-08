@@ -15,9 +15,19 @@ const base = `${import.meta.env.BASE_URL}projects/`;
 
 function PhoneFrame({ className, children }: { className?: string; children: ReactNode }) {
   return <div className={`phone-frame${className ? ` ${className}` : ""}`}>
-    <div className="phone-screen">
-      <div className="phone-status" aria-hidden="true"><span>9:41</span><i className="phone-island" /><span className="phone-indicators" /></div>
-      {children}
+    <div className="phone-tile">
+      <div className="phone-screen">
+        <div className="phone-status" aria-hidden="true">
+          <span className="phone-time">9:41</span>
+          <span className="phone-icons">
+            <svg viewBox="0 0 20 12" aria-hidden="true"><rect x="1" y="8" width="3" height="3" rx=".6" fill="currentColor" /><rect x="6" y="6" width="3" height="5" rx=".6" fill="currentColor" /><rect x="11" y="3" width="3" height="8" rx=".6" fill="currentColor" /><rect x="16" width="3" height="11" rx=".6" fill="currentColor" /></svg>
+            <svg viewBox="0 0 20 14" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><path d="M2 5.2a13 13 0 0 1 16 0" /><path d="M5.2 8.3a8 8 0 0 1 9.6 0" /><path d="M8.7 11.2a3.1 3.1 0 0 1 2.6 0" /><circle cx="10" cy="12" r=".8" fill="currentColor" stroke="none" /></svg>
+            <svg viewBox="0 0 24 12" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4"><rect x="1" y="1" width="19" height="10" rx="2.5" /><rect x="3" y="3" width="14" height="6" rx="1" fill="currentColor" stroke="none" /><rect x="21" y="4" width="2" height="4" rx=".8" fill="currentColor" stroke="none" /></svg>
+          </span>
+        </div>
+        {children}
+        <div className="phone-home" aria-hidden="true"><i /></div>
+      </div>
     </div>
   </div>;
 }
